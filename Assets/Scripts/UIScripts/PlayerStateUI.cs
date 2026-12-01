@@ -5,7 +5,6 @@ using TMPro;
 public class PlayerStateUI : MonoBehaviour
 {
     [Header("UI References")]
-    [SerializeField] private TextMeshProUGUI playerStateText;
     [SerializeField] private TextMeshProUGUI speedtext;
     
     [Header("Player Reference")]
