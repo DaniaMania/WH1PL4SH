@@ -88,8 +88,6 @@ public class HUDEffects : MonoBehaviour
         // A velocity kick of dip * omega peaks at roughly dip pixels (a bit less with damping)
         float omega = 2f * Mathf.PI * cameraSettings.LandingBounceFrequency;
         _bounceVelocity -= dip * omega;
-        
-        Debug.Log($"[HUDEffects] Landed at {impactSpeed:0.00} m/s on {hudRoot.name}", hudRoot);
     }
 
     // Damped spring: frequency in Hz, dampingRatio < 1 overshoots (bouncy), 1 = no overshoot
