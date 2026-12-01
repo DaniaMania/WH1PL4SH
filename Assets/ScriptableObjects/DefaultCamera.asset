@@ -28,9 +28,9 @@ MonoBehaviour:
   hudSwayMax: 20
   hudSwayFrequency: 3
   hudSwayDamping: 0.7
-  landingMinImpactSpeed: 10
-  landingMaxImpactSpeed: 20
-  landingBounceMin: 40
-  landingBounceMax: 50
+  landingMinImpactSpeed: 12
+  landingMaxImpactSpeed: 40
+  landingBounceMin: 20
+  landingBounceMax: 80
   landingBounceFrequency: 3
   landingBounceDamping: 0.4
