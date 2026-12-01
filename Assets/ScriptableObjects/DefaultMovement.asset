@@ -16,9 +16,9 @@ MonoBehaviour:
   walkGroundAcceleration: 100
   walkAirAcceleration: 50
   walkFriction: 50
-  jumpHeight: 3
+  jumpHeight: 4
   jumpBufferTime: 0.2
-  gravity: 50
+  gravity: 25
   groundCheckRadiusScale: 0.95
   groundCheckDistance: 0.14
   groundCheckStartOffset: 0
