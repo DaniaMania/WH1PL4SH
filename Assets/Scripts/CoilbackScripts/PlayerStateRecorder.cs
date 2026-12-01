@@ -13,9 +13,21 @@ public class PlayerStateRecorder : MonoBehaviour
     [SerializeField] private PlayerController playerController;
     [SerializeField] private Rigidbody playerRb;
 
+    // Paused by the Coilback while rewinding/aiming so the rewind itself isn't recorded
+    public bool IsRecording { get; set; } = true;
+
     private void FixedUpdate()
     {
-        RecordPosition();
+        if (IsRecording)
+            RecordPosition();
+    }
+
+    /* Drops every state after the given sequence, so the rewound-to point becomes the latest state */
+    public void TruncateTo(int sequence)
+    {
+        sequence = Mathf.Clamp(sequence, 0, _playerStates.Count);
+        _playerStates.RemoveRange(sequence, _playerStates.Count - sequence);
+        _currentPlayerSequence = _playerStates.Count;
     }
 
     /* Records player position, velocity, charge amount, and current time in a tuple in a list */

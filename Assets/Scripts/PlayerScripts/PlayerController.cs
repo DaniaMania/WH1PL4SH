@@ -53,7 +53,7 @@ public class PlayerController : MonoBehaviour
     {
         _moveInput = moveAction.action.ReadValue<Vector2>();
         
-        if (jumpAction.action.WasPressedThisFrame() && !coilback.IsRewinding)
+        if (jumpAction.action.WasPressedThisFrame() && !coilback.IsActive)
         {
             _bufferTimer = movement.JumpBufferTime;
         }
@@ -61,8 +61,8 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        // If the Coilback rewind is happening, input actions in FixedUpdate don't happen
-        if (coilback.IsRewinding) return;
+        // While the Coilback is rewinding or aiming, it owns the player and movement doesn't run
+        if (coilback.IsActive) return;
 
         CheckGround();
         Vector3 currentVelocity = rb.linearVelocity;
@@ -243,6 +243,22 @@ public class PlayerController : MonoBehaviour
         return (origin, radius, distance);
     } 
     
+    // Called by the Coilback on launch
+    public void ApplyLaunch(Vector3 velocity)
+    {
+        rb.linearVelocity = velocity;
+
+        // Treat it like a jump: ignore ground for GroundIgnoreAfterJump, otherwise the grounded
+        // slope-snap in CalculateVerticalVelocity would cancel an upward launch on the first tick
+        _isGrounded = false;
+        _groundNormal = Vector3.up;
+        _lastLeaveGroundTime = Time.time;
+        _bufferTimer = 0f;
+    }
+
+    // Full 3D look direction (includes pitch) used to aim the Coilback launch
+    public Vector3 LookDirection => playerCamera.transform.forward;
+
     // Reveal values so it can be used in DevTools
     public bool IsGrounded => _isGrounded;
     

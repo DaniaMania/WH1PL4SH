@@ -22,5 +22,26 @@ public class CoilbackSettings : ScriptableObject
     
     [Range(1, 20), Tooltip("Speed scale for the Coilback. (Lower = higher multiplier. Default 10)")]
     [SerializeField] private int coilbackSpeedScale = 10;
-    public float CoilbackSpeedScale => coilbackSpeedScale;
+    public int CoilbackSpeedScale => coilbackSpeedScale;
+
+    [Header("Aim & Launch")]
+    [Range(0.01f, 1f), Tooltip("Time scale while aiming after releasing the Coilback. (0.15 = 15% speed)")]
+    [SerializeField] private float aimTimeScale = 0.15f;
+    public float AimTimeScale => aimTimeScale;
+
+    [Min(0), Tooltip("How long the slow-mo aim window lasts before auto-launching. Real-time seconds. (s)")]
+    [SerializeField] private float aimDuration = 2f;
+    public float AimDuration => aimDuration;
+
+    [Min(0), Tooltip("Multiplier on the rewind speed at release to get the launch speed.")]
+    [SerializeField] private float launchSpeedMultiplier = 1f;
+    public float LaunchSpeedMultiplier => launchSpeedMultiplier;
+
+    [Min(0), Tooltip("Cap on launch speed, since rewind speed keeps accelerating the longer it's held. (m/s)")]
+    [SerializeField] private float maxLaunchSpeed = 60f;
+    public float MaxLaunchSpeed => maxLaunchSpeed;
+
+    [Min(0), Tooltip("Below this launch speed the aim state is skipped and the player is just released. (m/s)")]
+    [SerializeField] private float minLaunchSpeed = 2f;
+    public float MinLaunchSpeed => minLaunchSpeed;
 }
