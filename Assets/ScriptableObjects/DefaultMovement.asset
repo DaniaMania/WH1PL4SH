@@ -27,3 +27,14 @@ MonoBehaviour:
   groundLayers:
     serializedVersion: 2
     m_Bits: 55
+  maxDashCharges: 3
+  dashRechargeTime: 1.5
+  dashRechargeTimeSlow: 3
+  durationUntilSlowRecharge: 5
+  dashSpeed: 10
+  dashRedirect: 0
+  dashDirectionMode: 1
+  flattenBackDash: 0
+  dashDuration: 0.2
+  dashCancelsFall: 0
+  dashLocksMovement: 1

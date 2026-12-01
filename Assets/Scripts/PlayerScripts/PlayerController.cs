@@ -2,41 +2,55 @@ using System;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using System.Collections;
 using Unity.VectorGraphics;
 
 public class PlayerController : MonoBehaviour
 {
     private Vector2 _moveInput;
     private bool _isGrounded;
-    private bool _dashRechargeable;
     private Vector3 _groundNormal;
     private float _lastLeaveGroundTime;
     private float _bufferTimer;
-    
+
+    // Dash state
+    private bool _dashQueued;
+    private float _dashCharge;
+    private float _dashEndTime;
+    private float _airTime;
+
+    public event Action<Vector3> Dashed;
+
     [Header("Player References")]
     [SerializeField] private CinemachineCamera playerCamera;
     [SerializeField] private Rigidbody rb;
     [SerializeField] private MovementSettings movement;
     [SerializeField] private CapsuleCollider playerCapsuleCollider;
     [SerializeField] private CoilbackRewind coilback;
-    
+
     [Header("Movement Inputs")]
     [SerializeField] private InputActionReference moveAction;
     [SerializeField] private InputActionReference jumpAction;
+    [SerializeField] private InputActionReference dashAction;
 
     void Start()
     {
         // lock cursor to the middle of the screen (lock mode = locked caused cursor to not be visible as well)
         Cursor.lockState = CursorLockMode.Locked;
+
+        _dashCharge = movement.MaxDashCharges;
     }
     void Update()
     {
         _moveInput = moveAction.action.ReadValue<Vector2>();
-        
+
         if (jumpAction.action.IsPressed() && !coilback.IsRewinding)
         {
             _bufferTimer = movement.JumpBufferTime;
+        }
+
+        if (dashAction.action.WasPressedThisFrame() && !coilback.IsRewinding)
+        {
+            _dashQueued = true;
         }
     }
 
@@ -46,15 +60,58 @@ public class PlayerController : MonoBehaviour
         if (coilback.IsRewinding) return;
 
         CheckGround();
+        RechargeDash();
 
         Vector3 wishDirection = GetWishDirection(_moveInput);
         Vector3 currentVelocity = rb.linearVelocity;
         Vector3 currentHorizontal = new Vector3(currentVelocity.x, 0f, currentVelocity.z);
         Vector3 targetHorizontal = wishDirection * movement.WalkGroundSpeed;
-        
-        // Calculate horizontal and vertical velocity with the methods 
-        Vector3 newHorizontal = CalculateHorizontalVelocity(wishDirection, currentHorizontal, targetHorizontal);
-        float newVertical = CalculateVerticalVelocity(currentVelocity.y, currentHorizontal);
+
+        // Jumping
+        bool jumped = TryJump();
+        if (jumped)
+        {
+            _lastLeaveGroundTime = Time.time;
+            // Jumping ends any active dash (gravity comes back immediately)
+            _dashEndTime = Time.time;
+        }
+
+        // Dashing
+        bool dashed = TryConsumeDash();
+        if (dashed)
+            _dashEndTime = Time.time + movement.DashDuration;
+
+        bool dashing = Time.time < _dashEndTime;
+
+        // While dashing (and DashLocksMovement is on), keep the dash velocity instead of steering toward walk speed
+        bool skipHorizontal = dashed || (dashing && movement.DashLocksMovement);
+
+        // Calculate horizontal and vertical velocity with the methods
+        Vector3 newHorizontal = skipHorizontal
+            ? currentHorizontal
+            : CalculateHorizontalVelocity(wishDirection, currentHorizontal, targetHorizontal);
+        float newVertical = CalculateVerticalVelocity(currentVelocity.y, currentHorizontal, jumped, dashing);
+
+        if (dashed)
+        {
+            Vector3 full = new Vector3(newHorizontal.x, newVertical, newHorizontal.z);
+
+            if (movement.DashCancelsFall && full.y < 0)
+                full.y = 0;
+
+            Vector3 dashDirection = GetDashDirection(_moveInput);
+
+            Dashed?.Invoke(dashDirection);
+
+            full = ApplyDash(full, dashDirection);
+
+            newHorizontal = new Vector3(full.x, 0f, full.z);
+            newVertical = full.y;
+
+            // An upward dash leaves the ground, so ignore ground briefly like a jump
+            if (newVertical > 0)
+                _lastLeaveGroundTime = Time.time;
+        }
 
         // Apply velocities to player
         rb.linearVelocity = new Vector3(newHorizontal.x, newVertical, newHorizontal.z);
@@ -64,7 +121,7 @@ public class PlayerController : MonoBehaviour
     {
         // rate float is the speed that the player's current position reaches the target position (horizontally)
         float rate;
-        
+
         if (!_isGrounded)
             rate = movement.WalkAirAcceleration;
         else if (wishDirection == Vector3.zero)
@@ -75,9 +132,9 @@ public class PlayerController : MonoBehaviour
         return Vector3.MoveTowards(currentHorizontal, targetHorizontal, rate * Time.fixedDeltaTime);
     }
 
-    private float CalculateVerticalVelocity(float currentVertical, Vector3 currentHorizontal)
+    private float CalculateVerticalVelocity(float currentVertical, Vector3 currentHorizontal, bool jumped, bool dashing)
     {
-        if (TryJump())
+        if (jumped)
             // v^2 = u^2 + 2as, with u = 0 at the peak
             return Mathf.Sqrt(2f * movement.Gravity * movement.JumpHeight);
 
@@ -85,9 +142,87 @@ public class PlayerController : MonoBehaviour
             // Match the slope so the player sticks to the ground instead of launching off it
             return -(currentHorizontal.x * _groundNormal.x + currentHorizontal.z * _groundNormal.z) / _groundNormal.y;
 
+        // Gravity is suspended for DashDuration after a dash
+        if (dashing)
+            return currentVertical;
+
         return currentVertical - movement.Gravity * Time.fixedDeltaTime;
     }
-    
+
+    // Dash recharges at the normal rate on the ground and for the first DurationUntilSlowRecharge seconds in the air, then slowly
+    private void RechargeDash()
+    {
+        if (_isGrounded)
+            _airTime = 0f;
+        else
+            _airTime += Time.fixedDeltaTime;
+
+        float rechargeTime = _airTime < movement.DurationUntilSlowRecharge
+            ? movement.DashRechargeTime
+            : movement.DashRechargeTimeSlow;
+
+        _dashCharge = Mathf.Min(_dashCharge + Time.fixedDeltaTime / rechargeTime, movement.MaxDashCharges);
+    }
+
+    private bool TryConsumeDash()
+    {
+        if (_dashQueued && _dashCharge >= 1)
+        {
+            _dashQueued = false;
+            _dashCharge -= 1;
+            return true;
+        }
+        _dashQueued = false;
+        return false;
+    }
+
+    private Vector3 ApplyDash(Vector3 full, Vector3 direction)
+    {
+        if (movement.DashRedirect)
+        {
+            float fullHorizontalSpeed = new Vector3(full.x, 0, full.z).magnitude;
+
+            return direction * (fullHorizontalSpeed + movement.DashSpeed);
+        }
+
+        return full + direction * movement.DashSpeed;
+    }
+
+    private Vector3 GetDashDirection(Vector2 moveInput)
+    {
+        // Make 2 different forward, one flat and one not
+        Vector3 forward = playerCamera.transform.forward;
+
+        Vector3 forwardFlat = forward;
+        forwardFlat.y = 0;
+        forwardFlat.Normalize();
+
+        Vector3 right = playerCamera.transform.right;
+        Vector3 dashForward = forward;
+
+        // Switch case for different dash direction modes
+        switch (movement.DashDirectionMode)
+        {
+            case DashDirectionMode.FlatKeys:
+                if (moveInput == Vector2.zero)
+                    return forwardFlat;
+                return GetWishDirection(moveInput);
+
+            case DashDirectionMode.CameraLook:
+                return forward;
+
+            case DashDirectionMode.CameraRelativeKeys:
+                if (moveInput == Vector2.zero)
+                    return forward;
+                if (moveInput.y < 0 && movement.FlattenBackDash)
+                    dashForward = forwardFlat;
+
+                return (dashForward * moveInput.y + right * moveInput.x).normalized;
+
+            default:
+                return forward;
+        }
+    }
 
     /* Changes 2D input into 3D world direction relative to camera*/
     private Vector3 GetWishDirection(Vector2 moveInput)
@@ -96,25 +231,25 @@ public class PlayerController : MonoBehaviour
         Vector3 forward = playerCamera.transform.forward;
         forward.y = 0;
         forward.Normalize();
-        
+
         Vector3 right = playerCamera.transform.right;
         right.y = 0;
         right.Normalize();
-        
+
         // Unit length so diagonals are not faster (only input)
         return ((forward * moveInput.y) + (right * moveInput.x)).normalized;
     }
 
     private bool TryJump()
     {
-       // check if player is grounded
-            if (_bufferTimer > 0 && _isGrounded)
-            {
-                _bufferTimer = 0;
-                return true;
-            }
-            _bufferTimer -= Time.fixedDeltaTime;
-            return false;
+        // check if player is grounded
+        if (_bufferTimer > 0 && _isGrounded)
+        {
+            _bufferTimer = 0;
+            return true;
+        }
+        _bufferTimer -= Time.fixedDeltaTime;
+        return false;
     }
 
     // Ground check based on sphere cast
@@ -147,7 +282,7 @@ public class PlayerController : MonoBehaviour
     {
         if (movement == null || playerCapsuleCollider == null)
             return;
-        
+
         var (origin, radius, distance) = GetGroundCastGeometry();
         if (Application.isPlaying == false)
             Gizmos.color = Color.grey;
@@ -155,7 +290,7 @@ public class PlayerController : MonoBehaviour
             Gizmos.color = Color.green;
         else
             Gizmos.color = Color.red;
-        
+
         Gizmos.DrawWireSphere(origin, radius);
         Gizmos.DrawWireSphere(origin + Vector3.down * distance, radius);
         Gizmos.DrawLine(origin, origin + Vector3.down * distance);
@@ -169,13 +304,19 @@ public class PlayerController : MonoBehaviour
         Vector3 origin = bottomCenter + Vector3.up * movement.GroundCheckStartOffset;
         float radius = playerCapsuleCollider.radius * movement.GroundCheckRadiusScale;
         float distance = movement.GroundCheckStartOffset + playerCapsuleCollider.radius * (1 - movement.GroundCheckRadiusScale) + movement.GroundCheckDistance;
-        
+
         return (origin, radius, distance);
-    } 
-    
-    // Reveal values so it can be used in DevTools
+    }
+
+    // Reveal values so it can be used in DevTools / UI / Coilback
     public bool IsGrounded => _isGrounded;
-    
+
+    public float DashCharge
+    {
+        get { return _dashCharge; }
+        set { _dashCharge = value; }
+    }
+
     public float HorizontalSpeed => new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z).magnitude;
     public float TotalSpeed => rb.linearVelocity.magnitude;
 }
