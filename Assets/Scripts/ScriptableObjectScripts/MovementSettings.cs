@@ -3,6 +3,12 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "MovementSettings", menuName = "Scriptable Objects/MovementSettings")]
 public class MovementSettings : ScriptableObject
 {
+    [Header("Idle")] 
+    [Min(0), Tooltip("Speed threshold that counts as idle.")]
+    [SerializeField] private float idleSpeedThreshold = 0.1f;
+    public float IdleSpeedThreshold => idleSpeedThreshold; 
+    
+    
     [Header("Walking")] 
     [Min(0), Tooltip("Speed that the player aims for (max speed) when in walking mode and grounded.")]
     [SerializeField] private float walkGroundSpeed = 10;
@@ -25,6 +31,10 @@ public class MovementSettings : ScriptableObject
     [Min(0), Tooltip("Speed at which the player automatically switches to running state.")]
     [SerializeField] private float runStateSpeed = 25;
     public float RunStateSpeed => runStateSpeed; 
+    
+    [Min(0), Tooltip("Speed at which the player automatically switches to running state.")]
+    [SerializeField] private float runExitSpeed = 23;
+    public float RunExitSpeed => runExitSpeed; 
     
     
     

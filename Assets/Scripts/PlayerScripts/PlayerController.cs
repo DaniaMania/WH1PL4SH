@@ -53,7 +53,7 @@ public class PlayerController : MonoBehaviour
     {
         _moveInput = moveAction.action.ReadValue<Vector2>();
         
-        if (jumpAction.action.IsPressed() && !coilback.IsRewinding)
+        if (jumpAction.action.WasPressedThisFrame() && !coilback.IsRewinding)
         {
             _bufferTimer = movement.JumpBufferTime;
         }
@@ -69,27 +69,17 @@ public class PlayerController : MonoBehaviour
         Vector3 wishDirection = GetWishDirection(_moveInput);
         Vector3 currentHorizontal = new Vector3(currentVelocity.x, 0f, currentVelocity.z);
         Vector3 targetHorizontal;
-
-        // Check what state the player is in based on velocity
-        if (currentVelocity.magnitude >= movement.RunStateSpeed)
-        {
-            _playerState = MovementState.Running;
+        
+        if (_playerState == MovementState.Running)
             targetHorizontal = playerCamera.transform.forward * 30;
-        }
-        else if (currentVelocity.magnitude < movement.RunStateSpeed && currentVelocity.magnitude > 0)
-        {
-            _playerState = MovementState.Walking;
-            targetHorizontal = wishDirection * movement.WalkGroundSpeed;
-        }
         else
-        {
-            _playerState = MovementState.Idle;
             targetHorizontal = wishDirection * movement.WalkGroundSpeed;
-        }
+
+        UpdateMovementState(currentHorizontal.magnitude, wishDirection);
         
         // Calculate horizontal and vertical velocity with the methods 
         Vector3 newHorizontal = CalculateHorizontalVelocity(wishDirection, currentHorizontal, targetHorizontal);
-        float newVertical = CalculateVerticalVelocity(currentVelocity.y, currentHorizontal);
+        float newVertical = CalculateVerticalVelocity(currentVelocity.y, newHorizontal);
 
         // Apply velocities to player
         rb.linearVelocity = new Vector3(newHorizontal.x, newVertical, newHorizontal.z);
@@ -136,7 +126,7 @@ public class PlayerController : MonoBehaviour
         return Vector3.MoveTowards(currentHorizontal, targetHorizontal, rate * Time.fixedDeltaTime);
     }
 
-    private float CalculateVerticalVelocity(float currentVertical, Vector3 currentHorizontal)
+    private float CalculateVerticalVelocity(float currentVertical, Vector3 newHorizontal)
     {
         if (TryJump())
             // v^2 = u^2 + 2as, with u = 0 at the peak
@@ -144,7 +134,7 @@ public class PlayerController : MonoBehaviour
 
         if (_isGrounded)
             // Match the slope so the player sticks to the ground instead of launching off it
-            return -(currentHorizontal.x * _groundNormal.x + currentHorizontal.z * _groundNormal.z) / _groundNormal.y;
+            return -(newHorizontal.x * _groundNormal.x + newHorizontal.z * _groundNormal.z) / _groundNormal.y;
 
         return currentVertical - movement.Gravity * Time.fixedDeltaTime;
     }
@@ -169,13 +159,14 @@ public class PlayerController : MonoBehaviour
     private bool TryJump()
     {
        // check if player is grounded
-            if (_bufferTimer > 0 && _isGrounded)
-            {
-                _bufferTimer = 0;
-                return true;
-            }
-            _bufferTimer -= Time.fixedDeltaTime;
-            return false;
+       if (_bufferTimer > 0 && _isGrounded)
+       {
+           _bufferTimer = 0;
+           _lastLeaveGroundTime = Time.time;
+           return true;
+       }
+       _bufferTimer -= Time.fixedDeltaTime;
+       return false;
     }
 
     // Ground check based on sphere cast
@@ -201,6 +192,24 @@ public class PlayerController : MonoBehaviour
             _isGrounded = false;
             _groundNormal = Vector3.up;
         }
+    }
+    
+    private void UpdateMovementState(float horizontalSpeed, Vector3 wishDirection)
+    {
+        if (_playerState == MovementState.Running)
+        {
+            // Only drop out of running once clearly below the entry speed
+            if (horizontalSpeed < movement.RunExitSpeed)
+                _playerState = MovementState.Walking;
+            return;
+        }
+
+        if (horizontalSpeed >= movement.RunStateSpeed)
+            _playerState = MovementState.Running;
+        else if (horizontalSpeed < movement.IdleSpeedThreshold && wishDirection == Vector3.zero)
+            _playerState = MovementState.Idle;
+        else
+            _playerState = MovementState.Walking;
     }
 
     // Gizmos for sphere cast
