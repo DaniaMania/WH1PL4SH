@@ -31,7 +31,7 @@ MonoBehaviour:
   dashRechargeTime: 1.5
   dashRechargeTimeSlow: 3
   durationUntilSlowRecharge: 5
-  dashSpeed: 10
+  dashSpeed: 20
   dashRedirect: 0
   dashDirectionMode: 1
   flattenBackDash: 0

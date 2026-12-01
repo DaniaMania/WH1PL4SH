@@ -2,12 +2,6 @@ using System;
 using UnityEngine;
 using UnityEngine.Rendering;
 
-// Drives full-screen speed line materials from player speed.
-//   Below Appear Speed           -> lines fade out to each property's Off Value
-//   Appear Speed -> Full Speed   -> properties go from Min Value to Max Value
-//   Above Full Speed             -> Max Value
-// The Full Screen Pass renderer feature uses the material assets directly, so this edits the assets
-// at runtime and restores their original values when disabled (e.g. leaving Play mode).
 public class SpeedLinesController : MonoBehaviour
 {
     [Serializable]
@@ -242,20 +236,9 @@ public class SpeedLinesController : MonoBehaviour
 
         foreach (DrivenMaterial m in materials)
         {
-            if (m.material == null)
-            {
-                Debug.LogWarning($"[SpeedLines] A material slot on {name} is empty.", this);
-                continue;
-            }
-
             foreach (DrivenProperty p in m.properties)
             {
                 p.valid = !string.IsNullOrEmpty(p.reference) && m.material.HasProperty(p.reference);
-                if (!p.valid)
-                {
-                    Debug.LogWarning($"[SpeedLines] '{p.reference}' not found on {m.material.name}. Use the Reference name from the Shader Graph blackboard.", this);
-                    continue;
-                }
 
                 p.id = Shader.PropertyToID(p.reference);
                 p.original = m.material.GetFloat(p.id);
@@ -297,10 +280,6 @@ public class SpeedLinesController : MonoBehaviour
                     m.enabledIsKeyword = true;
                     m.enabledKeyword = keyword;
                     m.enabledOriginalKeyword = m.material.IsKeywordEnabled(keyword);
-                }
-                else
-                {
-                    Debug.LogWarning($"[SpeedLines] Enabled toggle '{m.enabledReference}' not found on {m.material.name} as a property or keyword.", this);
                 }
             }
         }
