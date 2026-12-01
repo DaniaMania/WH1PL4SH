@@ -162716,7 +162716,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '         Demo Build V4'
+  m_text: '         Demo Build V5
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 191dd936a2d93f148b150fa982679c93, type: 2}
   m_sharedMaterial: {fileID: -4324913905552013600, guid: 191dd936a2d93f148b150fa982679c93, type: 2}

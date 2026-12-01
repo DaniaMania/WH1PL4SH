@@ -23,7 +23,6 @@ public class PlayerController : MonoBehaviour
 
     public event Action<Vector3> Dashed;
 
-    // Fires on the tick the player touches ground after being airborne. Passes downward impact speed (m/s, positive)
     public event Action<float> Landed;
 
     [Header("Player References")]

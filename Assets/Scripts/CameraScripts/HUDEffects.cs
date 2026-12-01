@@ -1,10 +1,5 @@
 using UnityEngine;
 
-// Moves the HUD root (UIPanel) instead of changing the UI camera's FOV, so nothing stretches.
-// Three springs, summed:
-//   Zoom   - HUD scales with speed, lagging behind the world FOV
-//   Sway   - HUD trails behind camera turns
-//   Bounce - HUD dips and springs back on landing, scaled by impact speed
 public class HUDEffects : MonoBehaviour
 {
     [SerializeField] private CameraSettings cameraSettings;
