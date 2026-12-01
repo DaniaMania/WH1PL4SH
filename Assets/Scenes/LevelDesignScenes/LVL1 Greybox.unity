@@ -216337,6 +216337,7 @@ GameObject:
   - component: {fileID: 1513742215}
   - component: {fileID: 1513742217}
   - component: {fileID: 1513742218}
+  - component: {fileID: 1513742219}
   m_Layer: 0
   m_Name: CameraEffects
   m_TagString: Untagged
@@ -216390,6 +216391,63 @@ MonoBehaviour:
   playerController: {fileID: 131247123}
   hudRoot: {fileID: 1119325183}
   cameraTransform: {fileID: 330585546}
+--- !u!114 &1513742219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1513742214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c9745597ec150c41b7c509f035192f5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpeedLinesController
+  playerController: {fileID: 131247123}
+  cameraSettings: {fileID: 11400000, guid: 2c66ab12e1bbabe45bb5301271478383, type: 2}
+  appearSpeed: 15
+  fullSpeed: 25
+  hideHysteresis: 1
+  useTotalSpeed: 0
+  fadeInTime: 0.15
+  fadeOutTime: 0.4
+  intensitySmoothRate: 6
+  materials:
+  - material: {fileID: 2100000, guid: 99e0ee93f841b284e8b868ef6e1dc665, type: 2}
+    enabledReference: _enabled
+    properties:
+    - reference: _Alpha
+      offValue: 0
+      minValue: 0.3
+      maxValue: 1
+    - reference: _Mask_Size
+      offValue: 1
+      minValue: 0.7
+      maxValue: 0.3
+    scrollTimeReference: _Scroll_Time
+    scrollSpeedOff: 0
+    scrollSpeedMin: 1
+    scrollSpeedMax: 2
+  - material: {fileID: 2100000, guid: 75956baed910ed0418aba48fd40be04e, type: 2}
+    enabledReference: _enabled
+    properties:
+    - reference: _Distortion_Strength
+      offValue: 0
+      minValue: 0.5
+      maxValue: 3
+    - reference: _Mask_Size
+      offValue: 1
+      minValue: 0.75
+      maxValue: 0.3
+    scrollTimeReference: _Scroll_Time
+    scrollSpeedOff: 0
+    scrollSpeedMin: 1
+    scrollSpeedMax: 2
+  preview: 0
+  previewIntensity: 1
+  debugSpeed: 0
+  debugVisibility: 0
+  debugIntensity: 0
 --- !u!1 &1525572232
 GameObject:
   m_ObjectHideFlags: 0
@@ -263679,7 +263737,7 @@ MonoBehaviour:
   m_RequiresOpaqueTextureOption: 2
   m_CameraType: 1
   m_Cameras: []
-  m_RendererIndex: -1
+  m_RendererIndex: 1
   m_VolumeLayerMask:
     serializedVersion: 2
     m_Bits: 1

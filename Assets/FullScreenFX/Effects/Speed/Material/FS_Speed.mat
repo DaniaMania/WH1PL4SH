@@ -61,6 +61,7 @@ Material:
     - _Enabled: 0
     - _Mask_Contrast: 1
     - _Mask_Size: 0.56
+    - _Scroll_Time: 0
     - _Smoothness: 4
     - _Speed: 1
     - _enabled: 0

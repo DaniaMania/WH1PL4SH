@@ -49,6 +49,7 @@ Material:
     - _Distortion_Strength: 3
     - _Mask_Contrast: 0.8
     - _Mask_Size: 0.6
+    - _Scroll_Time: 0
     - _Speed: 1
     - _enabled: 0
     m_Colors:
