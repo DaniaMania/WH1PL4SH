@@ -16,7 +16,7 @@ MonoBehaviour:
   walkGroundAcceleration: 100
   walkAirAcceleration: 50
   walkFriction: 50
-  airBrake: 6
+  airBrake: 50
   airOverspeedHalfLife: 1
   groundOverspeedHalfLife: 1
   maxSpeed: 40
