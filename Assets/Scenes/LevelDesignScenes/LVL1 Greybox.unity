@@ -205653,7 +205653,7 @@ GameObject:
   - component: {fileID: 1446020465}
   - component: {fileID: 1446020464}
   m_Layer: 15
-  m_Name: SpeedText
+  m_Name: TimerText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -216406,7 +216406,7 @@ MonoBehaviour:
   playerController: {fileID: 131247123}
   cameraSettings: {fileID: 11400000, guid: 2c66ab12e1bbabe45bb5301271478383, type: 2}
   appearSpeed: 15
-  fullSpeed: 25
+  fullSpeed: 30
   hideHysteresis: 1
   useTotalSpeed: 0
   fadeInTime: 0.15
@@ -216423,11 +216423,11 @@ MonoBehaviour:
     - reference: _Mask_Size
       offValue: 1
       minValue: 0.7
-      maxValue: 0.3
+      maxValue: 0.35
     scrollTimeReference: _Scroll_Time
     scrollSpeedOff: 0
     scrollSpeedMin: 1
-    scrollSpeedMax: 2
+    scrollSpeedMax: 1.5
   - material: {fileID: 2100000, guid: 75956baed910ed0418aba48fd40be04e, type: 2}
     enabledReference: _enabled
     properties:
@@ -216438,11 +216438,11 @@ MonoBehaviour:
     - reference: _Mask_Size
       offValue: 1
       minValue: 0.75
-      maxValue: 0.3
+      maxValue: 0.35
     scrollTimeReference: _Scroll_Time
     scrollSpeedOff: 0
     scrollSpeedMin: 1
-    scrollSpeedMax: 2
+    scrollSpeedMax: 1.5
   preview: 0
   previewIntensity: 1
   debugSpeed: 0
@@ -244151,7 +244151,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 657a0f05a08cbff448a109a8807741b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpeedrunTrigger
-  speedrunTimer: {fileID: 25553034}
+  speedrunTimer: {fileID: 1446020464}
   resultPanel: {fileID: 623905888}
   finalTime: {fileID: 1894940215}
   newBestGroup: {fileID: 1085809742}

@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: DefaultCamera
   m_EditorClassIdentifier: Assembly-CSharp::CameraSettings
   baseFOV: 60
-  maxFOV: 80
+  maxFOV: 100
   fovStartSpeed: 5
-  fovEndSpeed: 25
+  fovEndSpeed: 50
   fovSmoothRate: 12
   useTotalSpeed: 0
-  dashFovPunch: 10
+  dashFovPunch: 20
   dashPunchDecayRate: 50
   effectsScale: 1
   hudScaleAtMaxSpeed: 0.95

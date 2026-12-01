@@ -145,43 +145,52 @@ public class PlayerController : MonoBehaviour
 
     private Vector3 CalculateHorizontalVelocity(Vector3 wishDirection, Vector3 currentHorizontal, Vector3 targetHorizontal)
     {
-        if (!_isGrounded)
+        float dt = Time.fixedDeltaTime;
+
+        // No input: brake (air brake in the air, friction on the ground)
+        if (wishDirection == Vector3.zero)
         {
-            float dt = Time.fixedDeltaTime;
-            float currentSpeed = currentHorizontal.magnitude;
-
-            // Air drag is the only thing that bleeds momentum in the air
-            float keptSpeed = Mathf.Max(currentSpeed - movement.AirDrag * dt, 0f);
-
-            // No input: coast
-            if (wishDirection == Vector3.zero)
-                return Vector3.MoveTowards(currentHorizontal, Vector3.zero, movement.AirDrag * dt);
-
-            Vector3 steered = Vector3.MoveTowards(currentHorizontal, targetHorizontal, movement.WalkAirAcceleration * dt);
-
-            // Above walk speed and still pushing along your motion: steer without braking down to walk speed
-            // (pushing against your motion, e.g. holding back, still brakes normally)
-            if (currentSpeed > movement.WalkGroundSpeed && Vector3.Dot(wishDirection, currentHorizontal) > 0f)
-                return steered.normalized * Mathf.Max(keptSpeed, steered.magnitude);
-
-            return steered;
+            float brake = _isGrounded ? movement.WalkFriction : movement.AirBrake;
+            return Vector3.MoveTowards(currentHorizontal, Vector3.zero, brake * dt);
         }
 
-        // Ground
-        float groundDt = Time.fixedDeltaTime;
-        float groundSpeed = currentHorizontal.magnitude;
+        // Steer toward walk speed in the input direction
+        float acceleration = _isGrounded ? movement.WalkGroundAcceleration : movement.WalkAirAcceleration;
+        Vector3 steered = Vector3.MoveTowards(currentHorizontal, targetHorizontal, acceleration * dt);
 
-        // Above walk speed and still pushing along your motion: bleed overspeed gently instead of snapping to walk speed
-        if (wishDirection != Vector3.zero && groundSpeed > movement.WalkGroundSpeed && Vector3.Dot(wishDirection, currentHorizontal) > 0f)
+        // Above walk speed and still pushing along your motion: keep the extra speed, letting it decay by half-life
+        // (pushing against your motion, e.g. holding back, still brakes normally through steering)
+        float speed = currentHorizontal.magnitude;
+        if (speed > movement.WalkGroundSpeed && Vector3.Dot(wishDirection, currentHorizontal) > 0f)
         {
-            Vector3 steered = Vector3.MoveTowards(currentHorizontal, targetHorizontal, movement.WalkGroundAcceleration * groundDt);
-            float kept = Mathf.Max(groundSpeed - movement.GroundOverspeedDecel * groundDt, movement.WalkGroundSpeed);
-            return steered.normalized * Mathf.Max(kept, steered.magnitude);
+            float keptSpeed = DecayOverspeed(speed, dt);
+            return steered.normalized * Mathf.Max(keptSpeed, steered.magnitude);
         }
 
-        // Normal ground movement: accelerate toward walk speed, or friction when there's no input
-        float rate = wishDirection == Vector3.zero ? movement.WalkFriction : movement.WalkGroundAcceleration;
-        return Vector3.MoveTowards(currentHorizontal, targetHorizontal, rate * groundDt);
+        return steered;
+    }
+
+    // Speed above walk speed fades in proportion to how far over you are (half-life), so chaining boosts
+    // builds toward a natural ceiling. Anything above MaxSpeed drains back to MaxSpeed much faster.
+    private float DecayOverspeed(float speed, float dt)
+    {
+        float walk = movement.WalkGroundSpeed;
+        float max = Mathf.Max(movement.MaxSpeed, walk);
+
+        float halfLife = _isGrounded ? movement.GroundOverspeedHalfLife : movement.AirOverspeedHalfLife;
+
+        float belowCap = Mathf.Min(speed, max) - walk;      // overspeed between walk and max
+        float aboveCap = Mathf.Max(speed - max, 0f);         // overspeed above max
+
+        return walk
+               + belowCap * HalfLifeFactor(halfLife, dt)
+               + aboveCap * HalfLifeFactor(movement.AboveMaxHalfLife, dt);
+    }
+
+    // Fraction remaining after dt for a given half-life (0 half-life = gone instantly)
+    private static float HalfLifeFactor(float halfLife, float dt)
+    {
+        return halfLife <= 0f ? 0f : Mathf.Pow(0.5f, dt / halfLife);
     }
 
     private float CalculateVerticalVelocity(float currentVertical, Vector3 currentHorizontal, bool jumped, bool dashing)

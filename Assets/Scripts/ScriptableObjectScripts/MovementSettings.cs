@@ -21,13 +21,28 @@ public class MovementSettings : ScriptableObject
     [SerializeField] private float walkFriction = 7;
     public float WalkFriction => walkFriction;
 
-    [Min(0), Tooltip("How fast horizontal speed bleeds off in the air with no input (m/s²). 0 = keep all momentum.")]
-    [SerializeField] private float airDrag = 0.5f;
-    public float AirDrag => airDrag;
+    [Min(0), Tooltip("How fast you slow down in the air when not pressing any movement keys (m/s²).")]
+    [SerializeField] private float airBrake = 6f;
+    public float AirBrake => airBrake;
     
-    [Min(0), Tooltip("How fast speed above walk speed bleeds off on the ground while holding a direction (m/s²). Keep a bit above Air Drag so jumping is rewarded but not required.")]
-    [SerializeField] private float groundOverspeedDecel = 4f;
-    public float GroundOverspeedDecel => groundOverspeedDecel;
+    
+    
+    [Header("Momentum")]
+    [Min(0), Tooltip("Seconds for speed above walk speed to halve while in the air (and holding a direction). Higher = boosts last longer.")]
+    [SerializeField] private float airOverspeedHalfLife = 1f;
+    public float AirOverspeedHalfLife => airOverspeedHalfLife;
+    
+    [Min(0), Tooltip("Seconds for speed above walk speed to halve while on the ground (and holding a direction). Lower than air = well-timed hops keep more speed.")]
+    [SerializeField] private float groundOverspeedHalfLife = 0.3f;
+    public float GroundOverspeedHalfLife => groundOverspeedHalfLife;
+    
+    [Min(0), Tooltip("Soft speed cap (m/s). Dashes can push past it, but anything above drains back down quickly.")]
+    [SerializeField] private float maxSpeed = 30f;
+    public float MaxSpeed => maxSpeed;
+    
+    [Min(0), Tooltip("Seconds for speed above Max Speed to halve. Low = snaps back to the cap quickly.")]
+    [SerializeField] private float aboveMaxHalfLife = 0.1f;
+    public float AboveMaxHalfLife => aboveMaxHalfLife;
     
     
     [Header("Running")] 
