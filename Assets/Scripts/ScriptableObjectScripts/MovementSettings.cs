@@ -20,14 +20,6 @@ public class MovementSettings : ScriptableObject
     [Min(0), Tooltip("Player friction when in walking mode.")]
     [SerializeField] private float walkFriction = 7;
     public float WalkFriction => walkFriction;
-
-    [Min(0), Tooltip("How fast horizontal speed bleeds off in the air with no input (m/s²). 0 = keep all momentum.")]
-    [SerializeField] private float airDrag = 0.5f;
-    public float AirDrag => airDrag;
-    
-    [Min(0), Tooltip("How fast speed above walk speed bleeds off on the ground while holding a direction (m/s²). Keep a bit above Air Drag so jumping is rewarded but not required.")]
-    [SerializeField] private float groundOverspeedDecel = 4f;
-    public float GroundOverspeedDecel => groundOverspeedDecel;
     
     
     [Header("Running")] 
