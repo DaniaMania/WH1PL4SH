@@ -2,6 +2,7 @@ using System;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Unity.VectorGraphics;
 
 public class PlayerController : MonoBehaviour
 {
@@ -23,6 +24,7 @@ public class PlayerController : MonoBehaviour
 
     public event Action<Vector3> Dashed;
 
+    // Fires on the tick the player touches ground after being airborne. Passes downward impact speed (m/s, positive)
     public event Action<float> Landed;
 
     [Header("Player References")]
@@ -143,17 +145,43 @@ public class PlayerController : MonoBehaviour
 
     private Vector3 CalculateHorizontalVelocity(Vector3 wishDirection, Vector3 currentHorizontal, Vector3 targetHorizontal)
     {
-        // rate float is the speed that the player's current position reaches the target position (horizontally)
-        float rate;
-
         if (!_isGrounded)
-            rate = movement.WalkAirAcceleration;
-        else if (wishDirection == Vector3.zero)
-            rate = movement.WalkFriction;
-        else
-            rate = movement.WalkGroundAcceleration;
+        {
+            float dt = Time.fixedDeltaTime;
+            float currentSpeed = currentHorizontal.magnitude;
 
-        return Vector3.MoveTowards(currentHorizontal, targetHorizontal, rate * Time.fixedDeltaTime);
+            // Air drag is the only thing that bleeds momentum in the air
+            float keptSpeed = Mathf.Max(currentSpeed - movement.AirDrag * dt, 0f);
+
+            // No input: coast
+            if (wishDirection == Vector3.zero)
+                return Vector3.MoveTowards(currentHorizontal, Vector3.zero, movement.AirDrag * dt);
+
+            Vector3 steered = Vector3.MoveTowards(currentHorizontal, targetHorizontal, movement.WalkAirAcceleration * dt);
+
+            // Above walk speed and still pushing along your motion: steer without braking down to walk speed
+            // (pushing against your motion, e.g. holding back, still brakes normally)
+            if (currentSpeed > movement.WalkGroundSpeed && Vector3.Dot(wishDirection, currentHorizontal) > 0f)
+                return steered.normalized * Mathf.Max(keptSpeed, steered.magnitude);
+
+            return steered;
+        }
+
+        // Ground
+        float groundDt = Time.fixedDeltaTime;
+        float groundSpeed = currentHorizontal.magnitude;
+
+        // Above walk speed and still pushing along your motion: bleed overspeed gently instead of snapping to walk speed
+        if (wishDirection != Vector3.zero && groundSpeed > movement.WalkGroundSpeed && Vector3.Dot(wishDirection, currentHorizontal) > 0f)
+        {
+            Vector3 steered = Vector3.MoveTowards(currentHorizontal, targetHorizontal, movement.WalkGroundAcceleration * groundDt);
+            float kept = Mathf.Max(groundSpeed - movement.GroundOverspeedDecel * groundDt, movement.WalkGroundSpeed);
+            return steered.normalized * Mathf.Max(kept, steered.magnitude);
+        }
+
+        // Normal ground movement: accelerate toward walk speed, or friction when there's no input
+        float rate = wishDirection == Vector3.zero ? movement.WalkFriction : movement.WalkGroundAcceleration;
+        return Vector3.MoveTowards(currentHorizontal, targetHorizontal, rate * groundDt);
     }
 
     private float CalculateVerticalVelocity(float currentVertical, Vector3 currentHorizontal, bool jumped, bool dashing)
