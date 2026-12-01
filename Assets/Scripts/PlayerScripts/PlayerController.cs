@@ -2,8 +2,6 @@ using System;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using System.Collections;
-using Unity.VectorGraphics;
 
 public class PlayerController : MonoBehaviour
 {
@@ -13,6 +11,15 @@ public class PlayerController : MonoBehaviour
     private Vector3 _groundNormal;
     private float _lastLeaveGroundTime;
     private float _bufferTimer;
+
+    private enum MovementState
+    {
+        Idle,
+        Walking,
+        Running
+    }
+
+    private MovementState _playerState;
     
     [Header("Player References")]
     [SerializeField] private CinemachineCamera playerCamera;
@@ -24,12 +31,24 @@ public class PlayerController : MonoBehaviour
     [Header("Movement Inputs")]
     [SerializeField] private InputActionReference moveAction;
     [SerializeField] private InputActionReference jumpAction;
+    [SerializeField] private InputActionReference boostAction;
 
     void Start()
     {
         // lock cursor to the middle of the screen (lock mode = locked caused cursor to not be visible as well)
         Cursor.lockState = CursorLockMode.Locked;
+        
+        // immediately set the player to the idle state
+        _playerState = MovementState.Idle;
     }
+
+    private void Awake()
+    {
+        // Checking the rewind action key if it is pressed or released
+        boostAction.action.performed += OnBoostHeld;
+        boostAction.action.canceled += OnBoostHeld;
+    }
+    
     void Update()
     {
         _moveInput = moveAction.action.ReadValue<Vector2>();
@@ -46,11 +65,27 @@ public class PlayerController : MonoBehaviour
         if (coilback.IsRewinding) return;
 
         CheckGround();
-
-        Vector3 wishDirection = GetWishDirection(_moveInput);
         Vector3 currentVelocity = rb.linearVelocity;
+        Vector3 wishDirection = GetWishDirection(_moveInput);
         Vector3 currentHorizontal = new Vector3(currentVelocity.x, 0f, currentVelocity.z);
-        Vector3 targetHorizontal = wishDirection * movement.WalkGroundSpeed;
+        Vector3 targetHorizontal;
+
+        // Check what state the player is in based on velocity
+        if (currentVelocity.magnitude >= movement.RunStateSpeed)
+        {
+            _playerState = MovementState.Running;
+            targetHorizontal = playerCamera.transform.forward * 30;
+        }
+        else if (currentVelocity.magnitude < movement.RunStateSpeed && currentVelocity.magnitude > 0)
+        {
+            _playerState = MovementState.Walking;
+            targetHorizontal = wishDirection * movement.WalkGroundSpeed;
+        }
+        else
+        {
+            _playerState = MovementState.Idle;
+            targetHorizontal = wishDirection * movement.WalkGroundSpeed;
+        }
         
         // Calculate horizontal and vertical velocity with the methods 
         Vector3 newHorizontal = CalculateHorizontalVelocity(wishDirection, currentHorizontal, targetHorizontal);
@@ -59,18 +94,44 @@ public class PlayerController : MonoBehaviour
         // Apply velocities to player
         rb.linearVelocity = new Vector3(newHorizontal.x, newVertical, newHorizontal.z);
     }
+    
+    private void OnBoostHeld(InputAction.CallbackContext context)
+    {
+        // Runs when key is held down
+        if (context.performed)
+        {
+            Debug.Log("Boost Held Down");
+        }
+        // Runs when key is released
+        else if (context.canceled)
+        {
+            Debug.Log("Boost Released");
+        }
+    }
 
     private Vector3 CalculateHorizontalVelocity(Vector3 wishDirection, Vector3 currentHorizontal, Vector3 targetHorizontal)
     {
         // rate float is the speed that the player's current position reaches the target position (horizontally)
         float rate;
         
-        if (!_isGrounded)
-            rate = movement.WalkAirAcceleration;
-        else if (wishDirection == Vector3.zero)
-            rate = movement.WalkFriction;
+        if (_playerState == MovementState.Running)
+        {
+            if (!_isGrounded)
+                rate = movement.WalkAirAcceleration;
+            else if (wishDirection == Vector3.zero)
+                rate = movement.WalkFriction;
+            else
+                rate = movement.WalkGroundAcceleration;
+        }
         else
-            rate = movement.WalkGroundAcceleration;
+        {
+            if (!_isGrounded)
+                rate = movement.WalkAirAcceleration;
+            else if (wishDirection == Vector3.zero)
+                rate = movement.WalkFriction;
+            else
+                rate = movement.WalkGroundAcceleration;
+        }
 
         return Vector3.MoveTowards(currentHorizontal, targetHorizontal, rate * Time.fixedDeltaTime);
     }

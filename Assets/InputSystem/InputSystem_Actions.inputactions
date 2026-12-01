@@ -97,7 +97,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Run",
+                    "name": "Boost",
                     "type": "Button",
                     "id": "4467b8e3-cdbd-4234-860d-9b00a5c1be2c",
                     "expectedControlType": "",
@@ -478,7 +478,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Run",
+                    "action": "Boost",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

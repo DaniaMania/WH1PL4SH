@@ -13,9 +13,10 @@ MonoBehaviour:
   m_Name: DefaultMovement
   m_EditorClassIdentifier: Assembly-CSharp::MovementSettings
   walkGroundSpeed: 15
-  walkGroundAcceleration: 100
+  walkGroundAcceleration: 25
   walkAirAcceleration: 50
   walkFriction: 50
+  runStateSpeed: 25
   jumpHeight: 3
   jumpBufferTime: 0.2
   gravity: 50

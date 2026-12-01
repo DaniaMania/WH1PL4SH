@@ -22,7 +22,9 @@ public class MovementSettings : ScriptableObject
     
     
     [Header("Running")] 
-    
+    [Min(0), Tooltip("Speed at which the player automatically switches to running state.")]
+    [SerializeField] private float runStateSpeed = 25;
+    public float RunStateSpeed => runStateSpeed; 
     
     
     
