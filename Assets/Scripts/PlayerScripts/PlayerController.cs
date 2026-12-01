@@ -2,7 +2,6 @@ using System;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using Unity.VectorGraphics;
 
 public class PlayerController : MonoBehaviour
 {
@@ -18,7 +17,14 @@ public class PlayerController : MonoBehaviour
     private float _dashEndTime;
     private float _airTime;
 
+    // Landing detection
+    private bool _wasGrounded = true;
+    private float _lastAirVerticalVelocity;
+
     public event Action<Vector3> Dashed;
+
+    // Fires on the tick the player touches ground after being airborne. Passes downward impact speed (m/s, positive)
+    public event Action<float> Landed;
 
     [Header("Player References")]
     [SerializeField] private CinemachineCamera playerCamera;
@@ -57,9 +63,16 @@ public class PlayerController : MonoBehaviour
     void FixedUpdate()
     {
         // If the Coilback rewind is happening, input actions in FixedUpdate don't happen
-        if (coilback.IsRewinding) return;
+        if (coilback.IsRewinding)
+        {
+            // Don't treat the end of a rewind as a landing
+            _wasGrounded = true;
+            _lastAirVerticalVelocity = 0f;
+            return;
+        }
 
         CheckGround();
+        CheckLanding();
         RechargeDash();
 
         Vector3 wishDirection = GetWishDirection(_moveInput);
@@ -113,8 +126,20 @@ public class PlayerController : MonoBehaviour
                 _lastLeaveGroundTime = Time.time;
         }
 
+        // Remember the last airborne vertical velocity we applied (the solver zeroes it on contact, so rb can't be trusted on landing)
+        if (!_isGrounded)
+            _lastAirVerticalVelocity = newVertical;
+
         // Apply velocities to player
         rb.linearVelocity = new Vector3(newHorizontal.x, newVertical, newHorizontal.z);
+    }
+
+    private void CheckLanding()
+    {
+        if (_isGrounded && !_wasGrounded)
+            Landed?.Invoke(Mathf.Max(0f, -_lastAirVerticalVelocity));
+
+        _wasGrounded = _isGrounded;
     }
 
     private Vector3 CalculateHorizontalVelocity(Vector3 wishDirection, Vector3 currentHorizontal, Vector3 targetHorizontal)

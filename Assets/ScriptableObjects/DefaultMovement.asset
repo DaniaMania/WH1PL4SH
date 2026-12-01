@@ -20,7 +20,7 @@ MonoBehaviour:
   jumpBufferTime: 0.2
   gravity: 25
   groundCheckRadiusScale: 0.95
-  groundCheckDistance: 0.14
+  groundCheckDistance: 0.2
   groundCheckStartOffset: 0
   maxSlopeAngle: 45
   groundIgnoreAfterJump: 0.1

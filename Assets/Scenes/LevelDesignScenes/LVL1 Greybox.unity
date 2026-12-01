@@ -216334,6 +216334,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1513742215}
   - component: {fileID: 1513742217}
+  - component: {fileID: 1513742218}
   m_Layer: 0
   m_Name: CameraEffects
   m_TagString: Untagged
@@ -216371,7 +216372,22 @@ MonoBehaviour:
   cameraSettings: {fileID: 11400000, guid: 2c66ab12e1bbabe45bb5301271478383, type: 2}
   playerController: {fileID: 131247123}
   playerCamera: {fileID: 49997223}
-  playerUICamera: {fileID: 1828128856}
+--- !u!114 &1513742218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1513742214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b21bb8e91c7243408bf5e50308ab01a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HUDEffects
+  cameraSettings: {fileID: 11400000, guid: 2c66ab12e1bbabe45bb5301271478383, type: 2}
+  playerController: {fileID: 131247123}
+  hudRoot: {fileID: 1119325183}
+  cameraTransform: {fileID: 330585546}
 --- !u!1 &1525572232
 GameObject:
   m_ObjectHideFlags: 0

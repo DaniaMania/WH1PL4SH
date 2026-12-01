@@ -15,9 +15,22 @@ MonoBehaviour:
   baseFOV: 60
   maxFOV: 75
   fovStartSpeed: 10
-  fovEndSpeed: 50
+  fovEndSpeed: 15
   fovSmoothRate: 12
   useTotalSpeed: 0
   dashFovPunch: 10
   dashPunchDecayRate: 50
   effectsScale: 1
+  hudScaleAtMaxSpeed: 0.95
+  hudZoomFrequency: 1.5
+  hudZoomDamping: 0.6
+  hudSwayStrength: 0.02
+  hudSwayMax: 20
+  hudSwayFrequency: 3
+  hudSwayDamping: 0.7
+  landingMinImpactSpeed: 10
+  landingMaxImpactSpeed: 20
+  landingBounceMin: 40
+  landingBounceMax: 50
+  landingBounceFrequency: 3
+  landingBounceDamping: 0.4
