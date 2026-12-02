@@ -17,10 +17,10 @@ MonoBehaviour:
   walkAirAcceleration: 50
   walkFriction: 50
   airBrake: 50
-  airOverspeedHalfLife: 1
-  groundOverspeedHalfLife: 1
+  airOverspeedHalfLife: 1.5
+  groundOverspeedHalfLife: 1.5
   maxSpeed: 40
-  aboveMaxHalfLife: 0.1
+  aboveMaxHalfLife: 0.2
   jumpHeight: 4
   jumpBufferTime: 0.2
   gravity: 25
@@ -33,7 +33,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 55
   maxDashCharges: 3
-  dashRechargeTime: 3
+  dashRechargeTime: 2
   dashRechargeTimeSlow: 3
   durationUntilSlowRecharge: 5
   dashSpeed: 20
