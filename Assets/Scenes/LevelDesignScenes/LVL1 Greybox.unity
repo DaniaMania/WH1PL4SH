@@ -49856,7 +49856,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 1
+  m_RenderPostProcessing: 0
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
@@ -164368,6 +164368,8 @@ MonoBehaviour:
 
     coilback:[e]
 
+    dash:[shift]
+
     devtools:[tab]'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 191dd936a2d93f148b150fa982679c93, type: 2}
@@ -216441,8 +216443,8 @@ MonoBehaviour:
       maxValue: 0.35
     scrollTimeReference: _Scroll_Time
     scrollSpeedOff: 0
-    scrollSpeedMin: 1
-    scrollSpeedMax: 1.5
+    scrollSpeedMin: 0.5
+    scrollSpeedMax: 1
   preview: 0
   previewIntensity: 1
   debugSpeed: 0
@@ -263743,7 +263745,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
+  m_RenderPostProcessing: 1
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
