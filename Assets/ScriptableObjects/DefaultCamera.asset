@@ -21,7 +21,7 @@ MonoBehaviour:
   dashFovPunch: 20
   dashPunchDecayRate: 50
   effectsScale: 1
-  hudScaleAtMaxSpeed: 0.95
+  hudScaleAtMaxSpeed: 0.8
   hudZoomFrequency: 1.5
   hudZoomDamping: 0.6
   hudSwayStrength: 0.04
