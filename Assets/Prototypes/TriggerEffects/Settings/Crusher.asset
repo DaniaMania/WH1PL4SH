@@ -9,8 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 687932f0e1bd28c42baee750fcd13d7b, type: 3}
-  m_Name: Sliding door
-  m_EditorClassIdentifier: Assembly-CSharp::WH1PL4SH.Puzzles.DoorSettings
-  travelDistance: 3.5
-  moveSpeed: 6
+  m_Script: {fileID: 11500000, guid: 33ef1b717672b6546bceb39f43cae842, type: 3}
+  m_Name: Crusher
+  m_EditorClassIdentifier: Assembly-CSharp::WH1PL4SH.Puzzles.CrusherSettings
+  travelDistance: 3
+  slamSpeed: 12
+  retractSpeed: 3
+  bottomHoldTime: 0.35
+  rearmTime: 0.6

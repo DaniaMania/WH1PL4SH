@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6520fc85d43e1794388bff6c28d51e8b, type: 3}
-  m_Name: Pressure plate - 1 second release
+  m_Name: Pressure Plate
   m_EditorClassIdentifier: Assembly-CSharp::WH1PL4SH.Puzzles.PressurePlateSettings
-  releaseDelay: 1
+  releaseDelay: 2
   pressedDepth: 0.08
   visualSpeed: 0.5

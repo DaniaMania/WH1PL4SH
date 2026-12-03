@@ -14,6 +14,7 @@ public class UIMotionSettings : ScriptableObject
     [SerializeField] private float maxRetreatDist = 0.25f;
 
     [SerializeField] private float landingDip = 0.04f;
+    [Min(0.01f)] [SerializeField] private float landingReferenceHeight = 1.2f;
     [SerializeField] private float landingReturnSpeed = 0.3f;
     
     [SerializeField] private float startFallSpeed = 1f;
@@ -28,6 +29,7 @@ public class UIMotionSettings : ScriptableObject
     public float FullRetreatSpeed => fullRetreatSpeed;
     public float MaxRetreatDist => maxRetreatDist;
     public float LandingDip => landingDip;
+    public float LandingReferenceHeight => landingReferenceHeight;
     public float LandingReturnSpeed => landingReturnSpeed;
     public float StartFallSpeed => startFallSpeed;
     public float FallFlexPerAcceleration => fallFlexPerAcceleration;

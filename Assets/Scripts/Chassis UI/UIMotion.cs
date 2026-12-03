@@ -13,6 +13,8 @@ public class UIMotion : MonoBehaviour
     private bool wasGrounded;
     private float landingOffset;
     private float lastVerticalVelocity;
+    private float airbornePeakY;
+    
     private float fallTargetOffset;
     private float fallOffset;
     private float fallOffsetVelocity;
@@ -23,6 +25,7 @@ public class UIMotion : MonoBehaviour
         lastYaw = transform.parent.eulerAngles.y;
         
         wasGrounded = playerController.IsGrounded;
+        airbornePeakY = playerBody.position.y;
         lastVerticalVelocity = playerBody.linearVelocity.y;
     }
 
@@ -32,24 +35,34 @@ public class UIMotion : MonoBehaviour
         float downwardAcceleration = (lastVerticalVelocity - verticalVelocity) / Time.fixedDeltaTime;
         lastVerticalVelocity = verticalVelocity;
 
-        bool freefalling = !playerController.IsGrounded
-            && verticalVelocity < -uiMotionSettings.StartFallSpeed;
-        fallTargetOffset = freefalling && downwardAcceleration > 0f
-            ? downwardAcceleration * uiMotionSettings.FallFlexPerAcceleration
-            : 0f;
+        bool freefalling = !playerController.IsGrounded && verticalVelocity < -uiMotionSettings.StartFallSpeed;
+        fallTargetOffset = freefalling && downwardAcceleration > 0f 
+            ? downwardAcceleration * uiMotionSettings.FallFlexPerAcceleration : 0f;
     }
 
     void LateUpdate()
     {
         bool grounded = playerController.IsGrounded;
         bool justLanded = !wasGrounded && grounded;
-        wasGrounded = grounded;
-        
-        if (justLanded)
+
+        float playerY = playerBody.position.y;
+        if (grounded)
         {
-            // Debug.Log("Landed");
-            landingOffset = -uiMotionSettings.LandingDip;
+            if (justLanded)
+            {
+                float fallHeight = Mathf.Max(0f, airbornePeakY - playerY);
+                landingOffset = -uiMotionSettings.LandingDip
+                    * Mathf.Sqrt(fallHeight / uiMotionSettings.LandingReferenceHeight);
+            }
+
+            airbornePeakY = playerY;
         }
+        else
+        {
+            airbornePeakY = Mathf.Max(airbornePeakY, playerY);
+        }
+
+        wasGrounded = grounded;
         
         landingOffset = Mathf.MoveTowards(landingOffset, 0f, 
             uiMotionSettings.LandingReturnSpeed * Time.deltaTime);
