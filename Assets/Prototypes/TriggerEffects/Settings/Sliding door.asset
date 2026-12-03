@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 687932f0e1bd28c42baee750fcd13d7b, type: 3}
   m_Name: Sliding door
   m_EditorClassIdentifier: Assembly-CSharp::WH1PL4SH.Puzzles.DoorSettings
-  travelDistance: 3.5
+  travelDistance: 6
   moveSpeed: 6
