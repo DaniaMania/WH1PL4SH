@@ -17,7 +17,7 @@ MonoBehaviour:
   walkAirAcceleration: 50
   walkFriction: 50
   airBrake: 50
-  airOverspeedHalfLife: 1.5
+  airOverspeedHalfLife: 2
   groundOverspeedHalfLife: 1.5
   maxSpeed: 40
   aboveMaxHalfLife: 0.2
@@ -25,7 +25,7 @@ MonoBehaviour:
   jumpBufferTime: 0.2
   gravity: 25
   groundCheckRadiusScale: 0.95
-  groundCheckDistance: 0.2
+  groundCheckDistance: 0.1
   groundCheckStartOffset: 0
   maxSlopeAngle: 45
   groundIgnoreAfterJump: 0.1

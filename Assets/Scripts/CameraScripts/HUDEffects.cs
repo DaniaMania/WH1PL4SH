@@ -9,7 +9,6 @@ public class HUDEffects : MonoBehaviour
     [Tooltip("The camera whose turning the HUD trails behind (Main Camera).")]
     [SerializeField] private Transform cameraTransform;
 
-    // Substep so springs stay stable at low frame rates
     private const float MaxStep = 1f / 120f;
     private const float MaxFrameDelta = 0.1f;
 

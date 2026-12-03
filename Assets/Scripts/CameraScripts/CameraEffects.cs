@@ -1,8 +1,6 @@
 using UnityEngine;
 using Unity.Cinemachine;
 
-// World camera only: FOV widens with speed, plus a punch on dash.
-// The HUD is handled separately by HUDEffects so the UI camera's FOV never changes.
 public class CameraEffects : MonoBehaviour
 {
     [SerializeField] private CameraSettings cameraSettings;
