@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_PSXS_Horror_RedSky_Animated
+  m_Shader: {fileID: 4800000, guid: 5685b3a8bc08f9b449546de6f85510d2, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ANIMATE_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CloudTex:
+        m_Texture: {fileID: 2800000, guid: b7eff619afa0ae2449750cb5c007f1b6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SkyCube:
+        m_Texture: {fileID: 8900000, guid: 2beb1a7d1ad2aac43a00156a2a1bb4a8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Animate: 1
+    - _CloudCoverage: 0.45
+    - _CloudOpacity: 0.5
+    - _CloudScale: 0.7
+    - _CloudSpeed: 2.5
+    - _Exposure: 1
+    - _LightningInterval: 5
+    - _LightningStrength: 0
+    - _ParticleDensity: 0.5
+    - _ParticleKind: 0
+    - _ParticleSpeed: 1
+    - _RotateSpeed: 0
+    - _Rotation: 0
+    - _TwinkleAmount: 0
+    - _TwinkleSpeed: 3
+    - _TwinkleThreshold: 0.4
+    - _WaveSpeed: 0.5
+    - _WaveStrength: 0
+    m_Colors:
+    - _CloudColor: {r: 0.11764706, g: 0.015686275, b: 0.015686275, a: 1}
+    - _LightningColor: {r: 0.85, g: 0.87, b: 1, a: 1}
+    - _ParticleColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Tint: {r: 1, g: 1, b: 1, a: 1}
+    - _TwinkleExclude: {r: 0, g: 1, b: 0, a: 2}
+    - _WaveBand: {r: 10, g: 70, b: 0, a: 0}
+  m_BuildTextureStacks: []

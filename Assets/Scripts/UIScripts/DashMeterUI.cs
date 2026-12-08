@@ -5,42 +5,45 @@ using DG.Tweening;
 public class DashMeterUI : MonoBehaviour
 {
     [SerializeField] private PlayerController playerController;
-    [SerializeField] private Image[] dashCharges;
-    
+    [SerializeField] private Image dashIndicator;
+
     private float _fullOpacity = 1f;
-    private float _rechargingOpacity = 0.5f;
+    private float _unavailableOpacity = 0.5f;
     private Color _storedColor;
+    private bool? _lastCanDash;
 
     void Start()
     {
-        // Store the color of the dash charge immediately
-        _storedColor = dashCharges[0].color;
+        // Store the color of the dash indicator immediately
+        _storedColor = dashIndicator.color;
     }
+
     void Update()
     {
-        // For loop that goes over each dash charge
-        for(int i = 0; i < dashCharges.Length; i++)
-        {
-            // Fill amount is determined by the playerController's _dashCharge float
-            float fillAmount = Mathf.Clamp01(playerController.DashCharge - i);
-            
-            // Local variable to store the color of the current dash bar's charge
-            Color currentColor = dashCharges[i].color;
+        // Fill shows cooldown progress: empty right after a dash, full once the cooldown is over.
+        // Full but red = cooldown done, still need to touch the ground.
+        dashIndicator.fillAmount = playerController.DashCooldownProgress;
 
-            if (fillAmount >= 1)
-            {
-                // If the fill amount is 1 or greater the bar is the storedColor and full opacity
-                currentColor = _storedColor;
-                currentColor.a = _fullOpacity;
-            }
-            else
-            {
-                // If less than 1 then it is red and recharging opacity
-                currentColor = Color.lightCoral;
-                currentColor.a = _rechargingOpacity;
-            }
-            dashCharges[i].fillAmount = fillAmount;
-            dashCharges[i].DOColor(currentColor, .5f);
+        // Only start a color tween when availability changes (a new tween every frame stacks them)
+        bool canDash = playerController.CanDash;
+        if (canDash == _lastCanDash) return;
+        _lastCanDash = canDash;
+
+        Color targetColor;
+        if (canDash)
+        {
+            // Dash ready: stored color at full opacity
+            targetColor = _storedColor;
+            targetColor.a = _fullOpacity;
         }
+        else
+        {
+            // Dash spent or on cooldown: red at lower opacity
+            targetColor = Color.lightCoral;
+            targetColor.a = _unavailableOpacity;
+        }
+
+        dashIndicator.DOKill();
+        dashIndicator.DOColor(targetColor, .5f);
     }
 }

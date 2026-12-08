@@ -1,0 +1,1749 @@
+{
+  "version": "1.1.0",
+  "materials": [
+    {
+      "id": "broken-lane-asphalt",
+      "category": "asphalt",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/broken-lane-asphalt/broken-lane-asphalt_albedo.png",
+        "normal": "textures/asphalt/broken-lane-asphalt/broken-lane-asphalt_normal.png",
+        "roughness": "textures/asphalt/broken-lane-asphalt/broken-lane-asphalt_roughness.png",
+        "height": "textures/asphalt/broken-lane-asphalt/broken-lane-asphalt_height.png",
+        "albedo_64": "textures_native_low/asphalt/broken-lane-asphalt_psx_64.png"
+      }
+    },
+    {
+      "id": "cold-patch-potholes",
+      "category": "asphalt",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/cold-patch-potholes/cold-patch-potholes_albedo.png",
+        "normal": "textures/asphalt/cold-patch-potholes/cold-patch-potholes_normal.png",
+        "roughness": "textures/asphalt/cold-patch-potholes/cold-patch-potholes_roughness.png",
+        "height": "textures/asphalt/cold-patch-potholes/cold-patch-potholes_height.png",
+        "albedo_64": "textures_native_low/asphalt/cold-patch-potholes_psx_64.png"
+      }
+    },
+    {
+      "id": "crazed-yard-asphalt",
+      "category": "asphalt",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/crazed-yard-asphalt/crazed-yard-asphalt_albedo.png",
+        "normal": "textures/asphalt/crazed-yard-asphalt/crazed-yard-asphalt_normal.png",
+        "roughness": "textures/asphalt/crazed-yard-asphalt/crazed-yard-asphalt_roughness.png",
+        "height": "textures/asphalt/crazed-yard-asphalt/crazed-yard-asphalt_height.png",
+        "albedo_64": "textures_native_low/asphalt/crazed-yard-asphalt_psx_64.png"
+      }
+    },
+    {
+      "id": "freight-direction-chevron",
+      "category": "asphalt",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/freight-direction-chevron/freight-direction-chevron_albedo.png",
+        "normal": "textures/asphalt/freight-direction-chevron/freight-direction-chevron_normal.png",
+        "roughness": "textures/asphalt/freight-direction-chevron/freight-direction-chevron_roughness.png",
+        "height": "textures/asphalt/freight-direction-chevron/freight-direction-chevron_height.png",
+        "albedo_64": "textures_native_low/asphalt/freight-direction-chevron_psx_64.png"
+      }
+    },
+    {
+      "id": "pedestrian-bay-bars",
+      "category": "asphalt",
+      "suggested_repeat_m": 3,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/pedestrian-bay-bars/pedestrian-bay-bars_albedo.png",
+        "normal": "textures/asphalt/pedestrian-bay-bars/pedestrian-bay-bars_normal.png",
+        "roughness": "textures/asphalt/pedestrian-bay-bars/pedestrian-bay-bars_roughness.png",
+        "height": "textures/asphalt/pedestrian-bay-bars/pedestrian-bay-bars_height.png",
+        "albedo_64": "textures_native_low/asphalt/pedestrian-bay-bars_psx_64.png"
+      }
+    },
+    {
+      "id": "sealed-tar-expansion",
+      "category": "asphalt",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/sealed-tar-expansion/sealed-tar-expansion_albedo.png",
+        "normal": "textures/asphalt/sealed-tar-expansion/sealed-tar-expansion_normal.png",
+        "roughness": "textures/asphalt/sealed-tar-expansion/sealed-tar-expansion_roughness.png",
+        "height": "textures/asphalt/sealed-tar-expansion/sealed-tar-expansion_height.png",
+        "albedo_64": "textures_native_low/asphalt/sealed-tar-expansion_psx_64.png"
+      }
+    },
+    {
+      "id": "tar-overband-repairs",
+      "category": "asphalt",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/tar-overband-repairs/tar-overband-repairs_albedo.png",
+        "normal": "textures/asphalt/tar-overband-repairs/tar-overband-repairs_normal.png",
+        "roughness": "textures/asphalt/tar-overband-repairs/tar-overband-repairs_roughness.png",
+        "height": "textures/asphalt/tar-overband-repairs/tar-overband-repairs_height.png",
+        "albedo_64": "textures_native_low/asphalt/tar-overband-repairs_psx_64.png"
+      }
+    },
+    {
+      "id": "worn-asphalt",
+      "category": "asphalt",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/worn-asphalt/worn-asphalt_albedo.png",
+        "normal": "textures/asphalt/worn-asphalt/worn-asphalt_normal.png",
+        "roughness": "textures/asphalt/worn-asphalt/worn-asphalt_roughness.png",
+        "height": "textures/asphalt/worn-asphalt/worn-asphalt_height.png",
+        "albedo_64": "textures_native_low/asphalt/worn-asphalt_psx_64.png"
+      }
+    },
+    {
+      "id": "yellow-aisle-edge",
+      "category": "asphalt",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/asphalt/yellow-aisle-edge/yellow-aisle-edge_albedo.png",
+        "normal": "textures/asphalt/yellow-aisle-edge/yellow-aisle-edge_normal.png",
+        "roughness": "textures/asphalt/yellow-aisle-edge/yellow-aisle-edge_roughness.png",
+        "height": "textures/asphalt/yellow-aisle-edge/yellow-aisle-edge_height.png",
+        "albedo_64": "textures_native_low/asphalt/yellow-aisle-edge_psx_64.png"
+      }
+    },
+    {
+      "id": "breeze-vent-block",
+      "category": "brick",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/breeze-vent-block/breeze-vent-block_albedo.png",
+        "normal": "textures/brick/breeze-vent-block/breeze-vent-block_normal.png",
+        "roughness": "textures/brick/breeze-vent-block/breeze-vent-block_roughness.png",
+        "height": "textures/brick/breeze-vent-block/breeze-vent-block_height.png",
+        "albedo_64": "textures_native_low/brick/breeze-vent-block_psx_64.png"
+      }
+    },
+    {
+      "id": "cream-engineering-brick",
+      "category": "brick",
+      "suggested_repeat_m": 1.75,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/cream-engineering-brick/cream-engineering-brick_albedo.png",
+        "normal": "textures/brick/cream-engineering-brick/cream-engineering-brick_normal.png",
+        "roughness": "textures/brick/cream-engineering-brick/cream-engineering-brick_roughness.png",
+        "height": "textures/brick/cream-engineering-brick/cream-engineering-brick_height.png",
+        "albedo_64": "textures_native_low/brick/cream-engineering-brick_psx_64.png"
+      }
+    },
+    {
+      "id": "fireclay-header-bond",
+      "category": "brick",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/fireclay-header-bond/fireclay-header-bond_albedo.png",
+        "normal": "textures/brick/fireclay-header-bond/fireclay-header-bond_normal.png",
+        "roughness": "textures/brick/fireclay-header-bond/fireclay-header-bond_roughness.png",
+        "height": "textures/brick/fireclay-header-bond/fireclay-header-bond_height.png",
+        "albedo_64": "textures_native_low/brick/fireclay-header-bond_psx_64.png"
+      }
+    },
+    {
+      "id": "herringbone-floor-brick",
+      "category": "brick",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/herringbone-floor-brick/herringbone-floor-brick_albedo.png",
+        "normal": "textures/brick/herringbone-floor-brick/herringbone-floor-brick_normal.png",
+        "roughness": "textures/brick/herringbone-floor-brick/herringbone-floor-brick_roughness.png",
+        "height": "textures/brick/herringbone-floor-brick/herringbone-floor-brick_height.png",
+        "albedo_64": "textures_native_low/brick/herringbone-floor-brick_psx_64.png"
+      }
+    },
+    {
+      "id": "kiln-brick",
+      "category": "brick",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/kiln-brick/kiln-brick_albedo.png",
+        "normal": "textures/brick/kiln-brick/kiln-brick_normal.png",
+        "roughness": "textures/brick/kiln-brick/kiln-brick_roughness.png",
+        "height": "textures/brick/kiln-brick/kiln-brick_height.png",
+        "albedo_64": "textures_native_low/brick/kiln-brick_psx_64.png"
+      }
+    },
+    {
+      "id": "pressed-brick-pavers",
+      "category": "brick",
+      "suggested_repeat_m": 1.75,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/pressed-brick-pavers/pressed-brick-pavers_albedo.png",
+        "normal": "textures/brick/pressed-brick-pavers/pressed-brick-pavers_normal.png",
+        "roughness": "textures/brick/pressed-brick-pavers/pressed-brick-pavers_roughness.png",
+        "height": "textures/brick/pressed-brick-pavers/pressed-brick-pavers_height.png",
+        "albedo_64": "textures_native_low/brick/pressed-brick-pavers_psx_64.png"
+      }
+    },
+    {
+      "id": "pumice-block",
+      "category": "brick",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/pumice-block/pumice-block_albedo.png",
+        "normal": "textures/brick/pumice-block/pumice-block_normal.png",
+        "roughness": "textures/brick/pumice-block/pumice-block_roughness.png",
+        "height": "textures/brick/pumice-block/pumice-block_height.png",
+        "albedo_64": "textures_native_low/brick/pumice-block_psx_64.png"
+      }
+    },
+    {
+      "id": "sealed-brick-arches",
+      "category": "brick",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/sealed-brick-arches/sealed-brick-arches_albedo.png",
+        "normal": "textures/brick/sealed-brick-arches/sealed-brick-arches_normal.png",
+        "roughness": "textures/brick/sealed-brick-arches/sealed-brick-arches_roughness.png",
+        "height": "textures/brick/sealed-brick-arches/sealed-brick-arches_height.png",
+        "albedo_64": "textures_native_low/brick/sealed-brick-arches_psx_64.png"
+      }
+    },
+    {
+      "id": "whitewashed-exposed-brick",
+      "category": "brick",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/brick/whitewashed-exposed-brick/whitewashed-exposed-brick_albedo.png",
+        "normal": "textures/brick/whitewashed-exposed-brick/whitewashed-exposed-brick_normal.png",
+        "roughness": "textures/brick/whitewashed-exposed-brick/whitewashed-exposed-brick_roughness.png",
+        "height": "textures/brick/whitewashed-exposed-brick/whitewashed-exposed-brick_height.png",
+        "albedo_64": "textures_native_low/brick/whitewashed-exposed-brick_psx_64.png"
+      }
+    },
+    {
+      "id": "checker-office-carpet",
+      "category": "carpet",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/carpet/checker-office-carpet/checker-office-carpet_albedo.png",
+        "normal": "textures/carpet/checker-office-carpet/checker-office-carpet_normal.png",
+        "roughness": "textures/carpet/checker-office-carpet/checker-office-carpet_roughness.png",
+        "height": "textures/carpet/checker-office-carpet/checker-office-carpet_height.png",
+        "albedo_64": "textures_native_low/carpet/checker-office-carpet_psx_64.png"
+      }
+    },
+    {
+      "id": "recessed-walkoff-mat",
+      "category": "carpet",
+      "suggested_repeat_m": 1.4,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/carpet/recessed-walkoff-mat/recessed-walkoff-mat_albedo.png",
+        "normal": "textures/carpet/recessed-walkoff-mat/recessed-walkoff-mat_normal.png",
+        "roughness": "textures/carpet/recessed-walkoff-mat/recessed-walkoff-mat_roughness.png",
+        "height": "textures/carpet/recessed-walkoff-mat/recessed-walkoff-mat_height.png",
+        "albedo_64": "textures_native_low/carpet/recessed-walkoff-mat_psx_64.png"
+      }
+    },
+    {
+      "id": "ribbed-entrance-runner",
+      "category": "carpet",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/carpet/ribbed-entrance-runner/ribbed-entrance-runner_albedo.png",
+        "normal": "textures/carpet/ribbed-entrance-runner/ribbed-entrance-runner_normal.png",
+        "roughness": "textures/carpet/ribbed-entrance-runner/ribbed-entrance-runner_roughness.png",
+        "height": "textures/carpet/ribbed-entrance-runner/ribbed-entrance-runner_height.png",
+        "albedo_64": "textures_native_low/carpet/ribbed-entrance-runner_psx_64.png"
+      }
+    },
+    {
+      "id": "speckled-breakroom-carpet",
+      "category": "carpet",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/carpet/speckled-breakroom-carpet/speckled-breakroom-carpet_albedo.png",
+        "normal": "textures/carpet/speckled-breakroom-carpet/speckled-breakroom-carpet_normal.png",
+        "roughness": "textures/carpet/speckled-breakroom-carpet/speckled-breakroom-carpet_roughness.png",
+        "height": "textures/carpet/speckled-breakroom-carpet/speckled-breakroom-carpet_height.png",
+        "albedo_64": "textures_native_low/carpet/speckled-breakroom-carpet_psx_64.png"
+      }
+    },
+    {
+      "id": "stained-felt-underlay",
+      "category": "carpet",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/carpet/stained-felt-underlay/stained-felt-underlay_albedo.png",
+        "normal": "textures/carpet/stained-felt-underlay/stained-felt-underlay_normal.png",
+        "roughness": "textures/carpet/stained-felt-underlay/stained-felt-underlay_roughness.png",
+        "height": "textures/carpet/stained-felt-underlay/stained-felt-underlay_height.png",
+        "albedo_64": "textures_native_low/carpet/stained-felt-underlay_psx_64.png"
+      }
+    },
+    {
+      "id": "striped-carpet-squares",
+      "category": "carpet",
+      "suggested_repeat_m": 1.65,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/carpet/striped-carpet-squares/striped-carpet-squares_albedo.png",
+        "normal": "textures/carpet/striped-carpet-squares/striped-carpet-squares_normal.png",
+        "roughness": "textures/carpet/striped-carpet-squares/striped-carpet-squares_roughness.png",
+        "height": "textures/carpet/striped-carpet-squares/striped-carpet-squares_height.png",
+        "albedo_64": "textures_native_low/carpet/striped-carpet-squares_psx_64.png"
+      }
+    },
+    {
+      "id": "utility-room-loop-pile",
+      "category": "carpet",
+      "suggested_repeat_m": 1.4,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/carpet/utility-room-loop-pile/utility-room-loop-pile_albedo.png",
+        "normal": "textures/carpet/utility-room-loop-pile/utility-room-loop-pile_normal.png",
+        "roughness": "textures/carpet/utility-room-loop-pile/utility-room-loop-pile_roughness.png",
+        "height": "textures/carpet/utility-room-loop-pile/utility-room-loop-pile_height.png",
+        "albedo_64": "textures_native_low/carpet/utility-room-loop-pile_psx_64.png"
+      }
+    },
+    {
+      "id": "acoustic-ceiling-panels",
+      "category": "ceiling",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/acoustic-ceiling-panels/acoustic-ceiling-panels_albedo.png",
+        "normal": "textures/ceiling/acoustic-ceiling-panels/acoustic-ceiling-panels_normal.png",
+        "roughness": "textures/ceiling/acoustic-ceiling-panels/acoustic-ceiling-panels_roughness.png",
+        "height": "textures/ceiling/acoustic-ceiling-panels/acoustic-ceiling-panels_height.png",
+        "albedo_64": "textures_native_low/ceiling/acoustic-ceiling-panels_psx_64.png"
+      }
+    },
+    {
+      "id": "expanded-aluminum-baffle",
+      "category": "ceiling",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/expanded-aluminum-baffle/expanded-aluminum-baffle_albedo.png",
+        "normal": "textures/ceiling/expanded-aluminum-baffle/expanded-aluminum-baffle_normal.png",
+        "roughness": "textures/ceiling/expanded-aluminum-baffle/expanded-aluminum-baffle_roughness.png",
+        "height": "textures/ceiling/expanded-aluminum-baffle/expanded-aluminum-baffle_height.png",
+        "albedo_64": "textures_native_low/ceiling/expanded-aluminum-baffle_psx_64.png"
+      }
+    },
+    {
+      "id": "foil-insulation",
+      "category": "ceiling",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/foil-insulation/foil-insulation_albedo.png",
+        "normal": "textures/ceiling/foil-insulation/foil-insulation_normal.png",
+        "roughness": "textures/ceiling/foil-insulation/foil-insulation_roughness.png",
+        "height": "textures/ceiling/foil-insulation/foil-insulation_height.png",
+        "albedo_64": "textures_native_low/ceiling/foil-insulation_psx_64.png"
+      }
+    },
+    {
+      "id": "mineral-fiber-slotted-ceiling",
+      "category": "ceiling",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/mineral-fiber-slotted-ceiling/mineral-fiber-slotted-ceiling_albedo.png",
+        "normal": "textures/ceiling/mineral-fiber-slotted-ceiling/mineral-fiber-slotted-ceiling_normal.png",
+        "roughness": "textures/ceiling/mineral-fiber-slotted-ceiling/mineral-fiber-slotted-ceiling_roughness.png",
+        "height": "textures/ceiling/mineral-fiber-slotted-ceiling/mineral-fiber-slotted-ceiling_height.png",
+        "albedo_64": "textures_native_low/ceiling/mineral-fiber-slotted-ceiling_psx_64.png"
+      }
+    },
+    {
+      "id": "paper-faced-cavity-liner",
+      "category": "ceiling",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/paper-faced-cavity-liner/paper-faced-cavity-liner_albedo.png",
+        "normal": "textures/ceiling/paper-faced-cavity-liner/paper-faced-cavity-liner_normal.png",
+        "roughness": "textures/ceiling/paper-faced-cavity-liner/paper-faced-cavity-liner_roughness.png",
+        "height": "textures/ceiling/paper-faced-cavity-liner/paper-faced-cavity-liner_height.png",
+        "albedo_64": "textures_native_low/ceiling/paper-faced-cavity-liner_psx_64.png"
+      }
+    },
+    {
+      "id": "pressed-tin-cassette",
+      "category": "ceiling",
+      "suggested_repeat_m": 1.7,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/pressed-tin-cassette/pressed-tin-cassette_albedo.png",
+        "normal": "textures/ceiling/pressed-tin-cassette/pressed-tin-cassette_normal.png",
+        "roughness": "textures/ceiling/pressed-tin-cassette/pressed-tin-cassette_roughness.png",
+        "height": "textures/ceiling/pressed-tin-cassette/pressed-tin-cassette_height.png",
+        "albedo_64": "textures_native_low/ceiling/pressed-tin-cassette_psx_64.png"
+      }
+    },
+    {
+      "id": "riveted-foil-vapor-barrier",
+      "category": "ceiling",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/riveted-foil-vapor-barrier/riveted-foil-vapor-barrier_albedo.png",
+        "normal": "textures/ceiling/riveted-foil-vapor-barrier/riveted-foil-vapor-barrier_normal.png",
+        "roughness": "textures/ceiling/riveted-foil-vapor-barrier/riveted-foil-vapor-barrier_roughness.png",
+        "height": "textures/ceiling/riveted-foil-vapor-barrier/riveted-foil-vapor-barrier_height.png",
+        "albedo_64": "textures_native_low/ceiling/riveted-foil-vapor-barrier_psx_64.png"
+      }
+    },
+    {
+      "id": "sprayed-fireproofing",
+      "category": "ceiling",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/sprayed-fireproofing/sprayed-fireproofing_albedo.png",
+        "normal": "textures/ceiling/sprayed-fireproofing/sprayed-fireproofing_normal.png",
+        "roughness": "textures/ceiling/sprayed-fireproofing/sprayed-fireproofing_roughness.png",
+        "height": "textures/ceiling/sprayed-fireproofing/sprayed-fireproofing_height.png",
+        "albedo_64": "textures_native_low/ceiling/sprayed-fireproofing_psx_64.png"
+      }
+    },
+    {
+      "id": "suspended-grid-diffuser",
+      "category": "ceiling",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ceiling/suspended-grid-diffuser/suspended-grid-diffuser_albedo.png",
+        "normal": "textures/ceiling/suspended-grid-diffuser/suspended-grid-diffuser_normal.png",
+        "roughness": "textures/ceiling/suspended-grid-diffuser/suspended-grid-diffuser_roughness.png",
+        "height": "textures/ceiling/suspended-grid-diffuser/suspended-grid-diffuser_height.png",
+        "albedo_64": "textures_native_low/ceiling/suspended-grid-diffuser_psx_64.png"
+      }
+    },
+    {
+      "id": "board-formed-concrete",
+      "category": "concrete",
+      "suggested_repeat_m": 2,
+      "source": "OpenAI built-in ImageGen albedo; periodic crop and harmonization; derived surface maps",
+      "maps": {
+        "albedo": "textures/concrete/board-formed-concrete/board-formed-concrete_albedo.png",
+        "normal": "textures/concrete/board-formed-concrete/board-formed-concrete_normal.png",
+        "roughness": "textures/concrete/board-formed-concrete/board-formed-concrete_roughness.png",
+        "height": "textures/concrete/board-formed-concrete/board-formed-concrete_height.png",
+        "albedo_64": "textures_native_low/concrete/board-formed-concrete_psx_64.png"
+      }
+    },
+    {
+      "id": "broom-finished-concrete",
+      "category": "concrete",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/concrete/broom-finished-concrete/broom-finished-concrete_albedo.png",
+        "normal": "textures/concrete/broom-finished-concrete/broom-finished-concrete_normal.png",
+        "roughness": "textures/concrete/broom-finished-concrete/broom-finished-concrete_roughness.png",
+        "height": "textures/concrete/broom-finished-concrete/broom-finished-concrete_height.png",
+        "albedo_64": "textures_native_low/concrete/broom-finished-concrete_psx_64.png"
+      }
+    },
+    {
+      "id": "cold-pour-junction",
+      "category": "concrete",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/concrete/cold-pour-junction/cold-pour-junction_albedo.png",
+        "normal": "textures/concrete/cold-pour-junction/cold-pour-junction_normal.png",
+        "roughness": "textures/concrete/cold-pour-junction/cold-pour-junction_roughness.png",
+        "height": "textures/concrete/cold-pour-junction/cold-pour-junction_height.png",
+        "albedo_64": "textures_native_low/concrete/cold-pour-junction_psx_64.png"
+      }
+    },
+    {
+      "id": "concrete-control-joints",
+      "category": "concrete",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/concrete/concrete-control-joints/concrete-control-joints_albedo.png",
+        "normal": "textures/concrete/concrete-control-joints/concrete-control-joints_normal.png",
+        "roughness": "textures/concrete/concrete-control-joints/concrete-control-joints_roughness.png",
+        "height": "textures/concrete/concrete-control-joints/concrete-control-joints_height.png",
+        "albedo_64": "textures_native_low/concrete/concrete-control-joints_psx_64.png"
+      }
+    },
+    {
+      "id": "delaminated-paint-concrete",
+      "category": "concrete",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/concrete/delaminated-paint-concrete/delaminated-paint-concrete_albedo.png",
+        "normal": "textures/concrete/delaminated-paint-concrete/delaminated-paint-concrete_normal.png",
+        "roughness": "textures/concrete/delaminated-paint-concrete/delaminated-paint-concrete_roughness.png",
+        "height": "textures/concrete/delaminated-paint-concrete/delaminated-paint-concrete_height.png",
+        "albedo_64": "textures_native_low/concrete/delaminated-paint-concrete_psx_64.png"
+      }
+    },
+    {
+      "id": "patchworked-concrete",
+      "category": "concrete",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/concrete/patchworked-concrete/patchworked-concrete_albedo.png",
+        "normal": "textures/concrete/patchworked-concrete/patchworked-concrete_normal.png",
+        "roughness": "textures/concrete/patchworked-concrete/patchworked-concrete_roughness.png",
+        "height": "textures/concrete/patchworked-concrete/patchworked-concrete_height.png",
+        "albedo_64": "textures_native_low/concrete/patchworked-concrete_psx_64.png"
+      }
+    },
+    {
+      "id": "pebbled-aggregate-concrete",
+      "category": "concrete",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/concrete/pebbled-aggregate-concrete/pebbled-aggregate-concrete_albedo.png",
+        "normal": "textures/concrete/pebbled-aggregate-concrete/pebbled-aggregate-concrete_normal.png",
+        "roughness": "textures/concrete/pebbled-aggregate-concrete/pebbled-aggregate-concrete_roughness.png",
+        "height": "textures/concrete/pebbled-aggregate-concrete/pebbled-aggregate-concrete_height.png",
+        "albedo_64": "textures_native_low/concrete/pebbled-aggregate-concrete_psx_64.png"
+      }
+    },
+    {
+      "id": "shutter-tie-concrete",
+      "category": "concrete",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/concrete/shutter-tie-concrete/shutter-tie-concrete_albedo.png",
+        "normal": "textures/concrete/shutter-tie-concrete/shutter-tie-concrete_normal.png",
+        "roughness": "textures/concrete/shutter-tie-concrete/shutter-tie-concrete_roughness.png",
+        "height": "textures/concrete/shutter-tie-concrete/shutter-tie-concrete_height.png",
+        "albedo_64": "textures_native_low/concrete/shutter-tie-concrete_psx_64.png"
+      }
+    },
+    {
+      "id": "spalled-foundation",
+      "category": "concrete",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/concrete/spalled-foundation/spalled-foundation_albedo.png",
+        "normal": "textures/concrete/spalled-foundation/spalled-foundation_normal.png",
+        "roughness": "textures/concrete/spalled-foundation/spalled-foundation_roughness.png",
+        "height": "textures/concrete/spalled-foundation/spalled-foundation_height.png",
+        "albedo_64": "textures_native_low/concrete/spalled-foundation_psx_64.png"
+      }
+    },
+    {
+      "id": "coal-cinder-ground",
+      "category": "ground",
+      "suggested_repeat_m": 1.75,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/coal-cinder-ground/coal-cinder-ground_albedo.png",
+        "normal": "textures/ground/coal-cinder-ground/coal-cinder-ground_normal.png",
+        "roughness": "textures/ground/coal-cinder-ground/coal-cinder-ground_roughness.png",
+        "height": "textures/ground/coal-cinder-ground/coal-cinder-ground_height.png",
+        "albedo_64": "textures_native_low/ground/coal-cinder-ground_psx_64.png"
+      }
+    },
+    {
+      "id": "compacted-silt",
+      "category": "ground",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/compacted-silt/compacted-silt_albedo.png",
+        "normal": "textures/ground/compacted-silt/compacted-silt_normal.png",
+        "roughness": "textures/ground/compacted-silt/compacted-silt_roughness.png",
+        "height": "textures/ground/compacted-silt/compacted-silt_height.png",
+        "albedo_64": "textures_native_low/ground/compacted-silt_psx_64.png"
+      }
+    },
+    {
+      "id": "crusher-gravel",
+      "category": "ground",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/crusher-gravel/crusher-gravel_albedo.png",
+        "normal": "textures/ground/crusher-gravel/crusher-gravel_normal.png",
+        "roughness": "textures/ground/crusher-gravel/crusher-gravel_roughness.png",
+        "height": "textures/ground/crusher-gravel/crusher-gravel_height.png",
+        "albedo_64": "textures_native_low/ground/crusher-gravel_psx_64.png"
+      }
+    },
+    {
+      "id": "dried-flaking-mud",
+      "category": "ground",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/dried-flaking-mud/dried-flaking-mud_albedo.png",
+        "normal": "textures/ground/dried-flaking-mud/dried-flaking-mud_normal.png",
+        "roughness": "textures/ground/dried-flaking-mud/dried-flaking-mud_roughness.png",
+        "height": "textures/ground/dried-flaking-mud/dried-flaking-mud_height.png",
+        "albedo_64": "textures_native_low/ground/dried-flaking-mud_psx_64.png"
+      }
+    },
+    {
+      "id": "forklift-rut-soil",
+      "category": "ground",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/forklift-rut-soil/forklift-rut-soil_albedo.png",
+        "normal": "textures/ground/forklift-rut-soil/forklift-rut-soil_normal.png",
+        "roughness": "textures/ground/forklift-rut-soil/forklift-rut-soil_roughness.png",
+        "height": "textures/ground/forklift-rut-soil/forklift-rut-soil_height.png",
+        "albedo_64": "textures_native_low/ground/forklift-rut-soil_psx_64.png"
+      }
+    },
+    {
+      "id": "packed-track-ballast",
+      "category": "ground",
+      "suggested_repeat_m": 1.7,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/packed-track-ballast/packed-track-ballast_albedo.png",
+        "normal": "textures/ground/packed-track-ballast/packed-track-ballast_normal.png",
+        "roughness": "textures/ground/packed-track-ballast/packed-track-ballast_roughness.png",
+        "height": "textures/ground/packed-track-ballast/packed-track-ballast_height.png",
+        "albedo_64": "textures_native_low/ground/packed-track-ballast_psx_64.png"
+      }
+    },
+    {
+      "id": "sand-ripple-deposit",
+      "category": "ground",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/sand-ripple-deposit/sand-ripple-deposit_albedo.png",
+        "normal": "textures/ground/sand-ripple-deposit/sand-ripple-deposit_normal.png",
+        "roughness": "textures/ground/sand-ripple-deposit/sand-ripple-deposit_roughness.png",
+        "height": "textures/ground/sand-ripple-deposit/sand-ripple-deposit_height.png",
+        "albedo_64": "textures_native_low/ground/sand-ripple-deposit_psx_64.png"
+      }
+    },
+    {
+      "id": "sediment-with-utility-debris",
+      "category": "ground",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/sediment-with-utility-debris/sediment-with-utility-debris_albedo.png",
+        "normal": "textures/ground/sediment-with-utility-debris/sediment-with-utility-debris_normal.png",
+        "roughness": "textures/ground/sediment-with-utility-debris/sediment-with-utility-debris_roughness.png",
+        "height": "textures/ground/sediment-with-utility-debris/sediment-with-utility-debris_height.png",
+        "albedo_64": "textures_native_low/ground/sediment-with-utility-debris_psx_64.png"
+      }
+    },
+    {
+      "id": "wet-clay-channel",
+      "category": "ground",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/ground/wet-clay-channel/wet-clay-channel_albedo.png",
+        "normal": "textures/ground/wet-clay-channel/wet-clay-channel_normal.png",
+        "roughness": "textures/ground/wet-clay-channel/wet-clay-channel_roughness.png",
+        "height": "textures/ground/wet-clay-channel/wet-clay-channel_height.png",
+        "albedo_64": "textures_native_low/ground/wet-clay-channel_psx_64.png"
+      }
+    },
+    {
+      "id": "checker-tread-steel",
+      "category": "metal",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/checker-tread-steel/checker-tread-steel_albedo.png",
+        "normal": "textures/metal/checker-tread-steel/checker-tread-steel_normal.png",
+        "roughness": "textures/metal/checker-tread-steel/checker-tread-steel_roughness.png",
+        "height": "textures/metal/checker-tread-steel/checker-tread-steel_height.png",
+        "albedo_64": "textures_native_low/metal/checker-tread-steel_psx_64.png"
+      }
+    },
+    {
+      "id": "dimpled-aluminum-deck",
+      "category": "metal",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/dimpled-aluminum-deck/dimpled-aluminum-deck_albedo.png",
+        "normal": "textures/metal/dimpled-aluminum-deck/dimpled-aluminum-deck_normal.png",
+        "roughness": "textures/metal/dimpled-aluminum-deck/dimpled-aluminum-deck_roughness.png",
+        "height": "textures/metal/dimpled-aluminum-deck/dimpled-aluminum-deck_height.png",
+        "albedo_64": "textures_native_low/metal/dimpled-aluminum-deck_psx_64.png"
+      }
+    },
+    {
+      "id": "expanded-diamond-mesh",
+      "category": "metal",
+      "suggested_repeat_m": 1,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/expanded-diamond-mesh/expanded-diamond-mesh_albedo.png",
+        "normal": "textures/metal/expanded-diamond-mesh/expanded-diamond-mesh_normal.png",
+        "roughness": "textures/metal/expanded-diamond-mesh/expanded-diamond-mesh_roughness.png",
+        "height": "textures/metal/expanded-diamond-mesh/expanded-diamond-mesh_height.png",
+        "albedo_64": "textures_native_low/metal/expanded-diamond-mesh_psx_64.png"
+      }
+    },
+    {
+      "id": "galvanized-zinc-spangle",
+      "category": "metal",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/galvanized-zinc-spangle/galvanized-zinc-spangle_albedo.png",
+        "normal": "textures/metal/galvanized-zinc-spangle/galvanized-zinc-spangle_normal.png",
+        "roughness": "textures/metal/galvanized-zinc-spangle/galvanized-zinc-spangle_roughness.png",
+        "height": "textures/metal/galvanized-zinc-spangle/galvanized-zinc-spangle_height.png",
+        "albedo_64": "textures_native_low/metal/galvanized-zinc-spangle_psx_64.png"
+      }
+    },
+    {
+      "id": "hazard-chevron-plate",
+      "category": "metal",
+      "suggested_repeat_m": 1,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/hazard-chevron-plate/hazard-chevron-plate_albedo.png",
+        "normal": "textures/metal/hazard-chevron-plate/hazard-chevron-plate_normal.png",
+        "roughness": "textures/metal/hazard-chevron-plate/hazard-chevron-plate_roughness.png",
+        "height": "textures/metal/hazard-chevron-plate/hazard-chevron-plate_height.png",
+        "albedo_64": "textures_native_low/metal/hazard-chevron-plate_psx_64.png"
+      }
+    },
+    {
+      "id": "perforated-guard-sheet",
+      "category": "metal",
+      "suggested_repeat_m": 1,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/perforated-guard-sheet/perforated-guard-sheet_albedo.png",
+        "normal": "textures/metal/perforated-guard-sheet/perforated-guard-sheet_normal.png",
+        "roughness": "textures/metal/perforated-guard-sheet/perforated-guard-sheet_roughness.png",
+        "height": "textures/metal/perforated-guard-sheet/perforated-guard-sheet_height.png",
+        "albedo_64": "textures_native_low/metal/perforated-guard-sheet_psx_64.png"
+      }
+    },
+    {
+      "id": "raised-metal-seams",
+      "category": "metal",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/raised-metal-seams/raised-metal-seams_albedo.png",
+        "normal": "textures/metal/raised-metal-seams/raised-metal-seams_normal.png",
+        "roughness": "textures/metal/raised-metal-seams/raised-metal-seams_roughness.png",
+        "height": "textures/metal/raised-metal-seams/raised-metal-seams_height.png",
+        "albedo_64": "textures_native_low/metal/raised-metal-seams_psx_64.png"
+      }
+    },
+    {
+      "id": "ribbed-steel",
+      "category": "metal",
+      "suggested_repeat_m": 2,
+      "source": "OpenAI built-in ImageGen albedo; periodic crop and harmonization; derived surface maps",
+      "maps": {
+        "albedo": "textures/metal/ribbed-steel/ribbed-steel_albedo.png",
+        "normal": "textures/metal/ribbed-steel/ribbed-steel_normal.png",
+        "roughness": "textures/metal/ribbed-steel/ribbed-steel_roughness.png",
+        "height": "textures/metal/ribbed-steel/ribbed-steel_height.png",
+        "albedo_64": "textures_native_low/metal/ribbed-steel_psx_64.png"
+      }
+    },
+    {
+      "id": "riveted-iron-panels",
+      "category": "metal",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/riveted-iron-panels/riveted-iron-panels_albedo.png",
+        "normal": "textures/metal/riveted-iron-panels/riveted-iron-panels_normal.png",
+        "roughness": "textures/metal/riveted-iron-panels/riveted-iron-panels_roughness.png",
+        "height": "textures/metal/riveted-iron-panels/riveted-iron-panels_height.png",
+        "albedo_64": "textures_native_low/metal/riveted-iron-panels_psx_64.png"
+      }
+    },
+    {
+      "id": "stamped-panel-door-skin",
+      "category": "metal",
+      "suggested_repeat_m": 1.75,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/stamped-panel-door-skin/stamped-panel-door-skin_albedo.png",
+        "normal": "textures/metal/stamped-panel-door-skin/stamped-panel-door-skin_normal.png",
+        "roughness": "textures/metal/stamped-panel-door-skin/stamped-panel-door-skin_roughness.png",
+        "height": "textures/metal/stamped-panel-door-skin/stamped-panel-door-skin_height.png",
+        "albedo_64": "textures_native_low/metal/stamped-panel-door-skin_psx_64.png"
+      }
+    },
+    {
+      "id": "trench-drain-grate",
+      "category": "metal",
+      "suggested_repeat_m": 1,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/trench-drain-grate/trench-drain-grate_albedo.png",
+        "normal": "textures/metal/trench-drain-grate/trench-drain-grate_normal.png",
+        "roughness": "textures/metal/trench-drain-grate/trench-drain-grate_roughness.png",
+        "height": "textures/metal/trench-drain-grate/trench-drain-grate_height.png",
+        "albedo_64": "textures_native_low/metal/trench-drain-grate_psx_64.png"
+      }
+    },
+    {
+      "id": "ventilator-louvers",
+      "category": "metal",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/ventilator-louvers/ventilator-louvers_albedo.png",
+        "normal": "textures/metal/ventilator-louvers/ventilator-louvers_normal.png",
+        "roughness": "textures/metal/ventilator-louvers/ventilator-louvers_roughness.png",
+        "height": "textures/metal/ventilator-louvers/ventilator-louvers_height.png",
+        "albedo_64": "textures_native_low/metal/ventilator-louvers_psx_64.png"
+      }
+    },
+    {
+      "id": "weld-bead-plating",
+      "category": "metal",
+      "suggested_repeat_m": 1.75,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/weld-bead-plating/weld-bead-plating_albedo.png",
+        "normal": "textures/metal/weld-bead-plating/weld-bead-plating_normal.png",
+        "roughness": "textures/metal/weld-bead-plating/weld-bead-plating_roughness.png",
+        "height": "textures/metal/weld-bead-plating/weld-bead-plating_height.png",
+        "albedo_64": "textures_native_low/metal/weld-bead-plating_psx_64.png"
+      }
+    },
+    {
+      "id": "woven-security-mesh",
+      "category": "metal",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/metal/woven-security-mesh/woven-security-mesh_albedo.png",
+        "normal": "textures/metal/woven-security-mesh/woven-security-mesh_normal.png",
+        "roughness": "textures/metal/woven-security-mesh/woven-security-mesh_roughness.png",
+        "height": "textures/metal/woven-security-mesh/woven-security-mesh_height.png",
+        "albedo_64": "textures_native_low/metal/woven-security-mesh_psx_64.png"
+      }
+    },
+    {
+      "id": "black-mildew-colonies",
+      "category": "organic",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/black-mildew-colonies/black-mildew-colonies_albedo.png",
+        "normal": "textures/organic/black-mildew-colonies/black-mildew-colonies_normal.png",
+        "roughness": "textures/organic/black-mildew-colonies/black-mildew-colonies_roughness.png",
+        "height": "textures/organic/black-mildew-colonies/black-mildew-colonies_height.png",
+        "albedo_64": "textures_native_low/organic/black-mildew-colonies_psx_64.png"
+      }
+    },
+    {
+      "id": "branching-damp-mycelium",
+      "category": "organic",
+      "suggested_repeat_m": 1.25,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/branching-damp-mycelium/branching-damp-mycelium_albedo.png",
+        "normal": "textures/organic/branching-damp-mycelium/branching-damp-mycelium_normal.png",
+        "roughness": "textures/organic/branching-damp-mycelium/branching-damp-mycelium_roughness.png",
+        "height": "textures/organic/branching-damp-mycelium/branching-damp-mycelium_height.png",
+        "albedo_64": "textures_native_low/organic/branching-damp-mycelium_psx_64.png"
+      }
+    },
+    {
+      "id": "iron-oxide-efflorescence",
+      "category": "organic",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/iron-oxide-efflorescence/iron-oxide-efflorescence_albedo.png",
+        "normal": "textures/organic/iron-oxide-efflorescence/iron-oxide-efflorescence_normal.png",
+        "roughness": "textures/organic/iron-oxide-efflorescence/iron-oxide-efflorescence_roughness.png",
+        "height": "textures/organic/iron-oxide-efflorescence/iron-oxide-efflorescence_height.png",
+        "albedo_64": "textures_native_low/organic/iron-oxide-efflorescence_psx_64.png"
+      }
+    },
+    {
+      "id": "orange-sludge-membrane",
+      "category": "organic",
+      "suggested_repeat_m": 1.4,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/orange-sludge-membrane/orange-sludge-membrane_albedo.png",
+        "normal": "textures/organic/orange-sludge-membrane/orange-sludge-membrane_normal.png",
+        "roughness": "textures/organic/orange-sludge-membrane/orange-sludge-membrane_roughness.png",
+        "height": "textures/organic/orange-sludge-membrane/orange-sludge-membrane_height.png",
+        "albedo_64": "textures_native_low/organic/orange-sludge-membrane_psx_64.png"
+      }
+    },
+    {
+      "id": "oxidized-copper-biofilm",
+      "category": "organic",
+      "suggested_repeat_m": 1.4,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/oxidized-copper-biofilm/oxidized-copper-biofilm_albedo.png",
+        "normal": "textures/organic/oxidized-copper-biofilm/oxidized-copper-biofilm_normal.png",
+        "roughness": "textures/organic/oxidized-copper-biofilm/oxidized-copper-biofilm_roughness.png",
+        "height": "textures/organic/oxidized-copper-biofilm/oxidized-copper-biofilm_height.png",
+        "albedo_64": "textures_native_low/organic/oxidized-copper-biofilm_psx_64.png"
+      }
+    },
+    {
+      "id": "root-intrusion-mat",
+      "category": "organic",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/root-intrusion-mat/root-intrusion-mat_albedo.png",
+        "normal": "textures/organic/root-intrusion-mat/root-intrusion-mat_normal.png",
+        "roughness": "textures/organic/root-intrusion-mat/root-intrusion-mat_roughness.png",
+        "height": "textures/organic/root-intrusion-mat/root-intrusion-mat_height.png",
+        "albedo_64": "textures_native_low/organic/root-intrusion-mat_psx_64.png"
+      }
+    },
+    {
+      "id": "salt-crust-evaporation",
+      "category": "organic",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/salt-crust-evaporation/salt-crust-evaporation_albedo.png",
+        "normal": "textures/organic/salt-crust-evaporation/salt-crust-evaporation_normal.png",
+        "roughness": "textures/organic/salt-crust-evaporation/salt-crust-evaporation_roughness.png",
+        "height": "textures/organic/salt-crust-evaporation/salt-crust-evaporation_height.png",
+        "albedo_64": "textures_native_low/organic/salt-crust-evaporation_psx_64.png"
+      }
+    },
+    {
+      "id": "sump-biofilm",
+      "category": "organic",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/sump-biofilm/sump-biofilm_albedo.png",
+        "normal": "textures/organic/sump-biofilm/sump-biofilm_normal.png",
+        "roughness": "textures/organic/sump-biofilm/sump-biofilm_roughness.png",
+        "height": "textures/organic/sump-biofilm/sump-biofilm_height.png",
+        "albedo_64": "textures_native_low/organic/sump-biofilm_psx_64.png"
+      }
+    },
+    {
+      "id": "waterline-bacterial-pellicle",
+      "category": "organic",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/organic/waterline-bacterial-pellicle/waterline-bacterial-pellicle_albedo.png",
+        "normal": "textures/organic/waterline-bacterial-pellicle/waterline-bacterial-pellicle_normal.png",
+        "roughness": "textures/organic/waterline-bacterial-pellicle/waterline-bacterial-pellicle_roughness.png",
+        "height": "textures/organic/waterline-bacterial-pellicle/waterline-bacterial-pellicle_height.png",
+        "albedo_64": "textures_native_low/organic/waterline-bacterial-pellicle_psx_64.png"
+      }
+    },
+    {
+      "id": "asbestos-style-wave-sheet",
+      "category": "roof",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/roof/asbestos-style-wave-sheet/asbestos-style-wave-sheet_albedo.png",
+        "normal": "textures/roof/asbestos-style-wave-sheet/asbestos-style-wave-sheet_normal.png",
+        "roughness": "textures/roof/asbestos-style-wave-sheet/asbestos-style-wave-sheet_roughness.png",
+        "height": "textures/roof/asbestos-style-wave-sheet/asbestos-style-wave-sheet_height.png",
+        "albedo_64": "textures_native_low/roof/asbestos-style-wave-sheet_psx_64.png"
+      }
+    },
+    {
+      "id": "bitumen-roofing-roll",
+      "category": "roof",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/roof/bitumen-roofing-roll/bitumen-roofing-roll_albedo.png",
+        "normal": "textures/roof/bitumen-roofing-roll/bitumen-roofing-roll_normal.png",
+        "roughness": "textures/roof/bitumen-roofing-roll/bitumen-roofing-roll_roughness.png",
+        "height": "textures/roof/bitumen-roofing-roll/bitumen-roofing-roll_height.png",
+        "albedo_64": "textures_native_low/roof/bitumen-roofing-roll_psx_64.png"
+      }
+    },
+    {
+      "id": "gravel-roof-tar-pad",
+      "category": "roof",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/roof/gravel-roof-tar-pad/gravel-roof-tar-pad_albedo.png",
+        "normal": "textures/roof/gravel-roof-tar-pad/gravel-roof-tar-pad_normal.png",
+        "roughness": "textures/roof/gravel-roof-tar-pad/gravel-roof-tar-pad_roughness.png",
+        "height": "textures/roof/gravel-roof-tar-pad/gravel-roof-tar-pad_height.png",
+        "albedo_64": "textures_native_low/roof/gravel-roof-tar-pad_psx_64.png"
+      }
+    },
+    {
+      "id": "interlocking-roof-shingles",
+      "category": "roof",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/roof/interlocking-roof-shingles/interlocking-roof-shingles_albedo.png",
+        "normal": "textures/roof/interlocking-roof-shingles/interlocking-roof-shingles_normal.png",
+        "roughness": "textures/roof/interlocking-roof-shingles/interlocking-roof-shingles_roughness.png",
+        "height": "textures/roof/interlocking-roof-shingles/interlocking-roof-shingles_height.png",
+        "albedo_64": "textures_native_low/roof/interlocking-roof-shingles_psx_64.png"
+      }
+    },
+    {
+      "id": "scalloped-slate-shingles",
+      "category": "roof",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/roof/scalloped-slate-shingles/scalloped-slate-shingles_albedo.png",
+        "normal": "textures/roof/scalloped-slate-shingles/scalloped-slate-shingles_normal.png",
+        "roughness": "textures/roof/scalloped-slate-shingles/scalloped-slate-shingles_roughness.png",
+        "height": "textures/roof/scalloped-slate-shingles/scalloped-slate-shingles_height.png",
+        "albedo_64": "textures_native_low/roof/scalloped-slate-shingles_psx_64.png"
+      }
+    },
+    {
+      "id": "soldered-sheet-roof",
+      "category": "roof",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/roof/soldered-sheet-roof/soldered-sheet-roof_albedo.png",
+        "normal": "textures/roof/soldered-sheet-roof/soldered-sheet-roof_normal.png",
+        "roughness": "textures/roof/soldered-sheet-roof/soldered-sheet-roof_roughness.png",
+        "height": "textures/roof/soldered-sheet-roof/soldered-sheet-roof_height.png",
+        "albedo_64": "textures_native_low/roof/soldered-sheet-roof_psx_64.png"
+      }
+    },
+    {
+      "id": "tiled-monitor-roof",
+      "category": "roof",
+      "suggested_repeat_m": 1.85,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/roof/tiled-monitor-roof/tiled-monitor-roof_albedo.png",
+        "normal": "textures/roof/tiled-monitor-roof/tiled-monitor-roof_normal.png",
+        "roughness": "textures/roof/tiled-monitor-roof/tiled-monitor-roof_roughness.png",
+        "height": "textures/roof/tiled-monitor-roof/tiled-monitor-roof_height.png",
+        "albedo_64": "textures_native_low/roof/tiled-monitor-roof_psx_64.png"
+      }
+    },
+    {
+      "id": "coin-grip-rubber",
+      "category": "rubber",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/rubber/coin-grip-rubber/coin-grip-rubber_albedo.png",
+        "normal": "textures/rubber/coin-grip-rubber/coin-grip-rubber_normal.png",
+        "roughness": "textures/rubber/coin-grip-rubber/coin-grip-rubber_roughness.png",
+        "height": "textures/rubber/coin-grip-rubber/coin-grip-rubber_height.png",
+        "albedo_64": "textures_native_low/rubber/coin-grip-rubber_psx_64.png"
+      }
+    },
+    {
+      "id": "crosshatch-insulation-rubber",
+      "category": "rubber",
+      "suggested_repeat_m": 1.15,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/rubber/crosshatch-insulation-rubber/crosshatch-insulation-rubber_albedo.png",
+        "normal": "textures/rubber/crosshatch-insulation-rubber/crosshatch-insulation-rubber_normal.png",
+        "roughness": "textures/rubber/crosshatch-insulation-rubber/crosshatch-insulation-rubber_roughness.png",
+        "height": "textures/rubber/crosshatch-insulation-rubber/crosshatch-insulation-rubber_height.png",
+        "albedo_64": "textures_native_low/rubber/crosshatch-insulation-rubber_psx_64.png"
+      }
+    },
+    {
+      "id": "interlock-workshop-mat",
+      "category": "rubber",
+      "suggested_repeat_m": 1.3,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/rubber/interlock-workshop-mat/interlock-workshop-mat_albedo.png",
+        "normal": "textures/rubber/interlock-workshop-mat/interlock-workshop-mat_normal.png",
+        "roughness": "textures/rubber/interlock-workshop-mat/interlock-workshop-mat_roughness.png",
+        "height": "textures/rubber/interlock-workshop-mat/interlock-workshop-mat_height.png",
+        "albedo_64": "textures_native_low/rubber/interlock-workshop-mat_psx_64.png"
+      }
+    },
+    {
+      "id": "oval-anti-fatigue-mat",
+      "category": "rubber",
+      "suggested_repeat_m": 1.1,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/rubber/oval-anti-fatigue-mat/oval-anti-fatigue-mat_albedo.png",
+        "normal": "textures/rubber/oval-anti-fatigue-mat/oval-anti-fatigue-mat_normal.png",
+        "roughness": "textures/rubber/oval-anti-fatigue-mat/oval-anti-fatigue-mat_roughness.png",
+        "height": "textures/rubber/oval-anti-fatigue-mat/oval-anti-fatigue-mat_height.png",
+        "albedo_64": "textures_native_low/rubber/oval-anti-fatigue-mat_psx_64.png"
+      }
+    },
+    {
+      "id": "recycled-rubber-crumb",
+      "category": "rubber",
+      "suggested_repeat_m": 1.4,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/rubber/recycled-rubber-crumb/recycled-rubber-crumb_albedo.png",
+        "normal": "textures/rubber/recycled-rubber-crumb/recycled-rubber-crumb_normal.png",
+        "roughness": "textures/rubber/recycled-rubber-crumb/recycled-rubber-crumb_roughness.png",
+        "height": "textures/rubber/recycled-rubber-crumb/recycled-rubber-crumb_height.png",
+        "albedo_64": "textures_native_low/rubber/recycled-rubber-crumb_psx_64.png"
+      }
+    },
+    {
+      "id": "ribbed-safety-matting",
+      "category": "rubber",
+      "suggested_repeat_m": 1.1,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/rubber/ribbed-safety-matting/ribbed-safety-matting_albedo.png",
+        "normal": "textures/rubber/ribbed-safety-matting/ribbed-safety-matting_normal.png",
+        "roughness": "textures/rubber/ribbed-safety-matting/ribbed-safety-matting_roughness.png",
+        "height": "textures/rubber/ribbed-safety-matting/ribbed-safety-matting_height.png",
+        "albedo_64": "textures_native_low/rubber/ribbed-safety-matting_psx_64.png"
+      }
+    },
+    {
+      "id": "rubber-honeycomb-runner",
+      "category": "rubber",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/rubber/rubber-honeycomb-runner/rubber-honeycomb-runner_albedo.png",
+        "normal": "textures/rubber/rubber-honeycomb-runner/rubber-honeycomb-runner_normal.png",
+        "roughness": "textures/rubber/rubber-honeycomb-runner/rubber-honeycomb-runner_roughness.png",
+        "height": "textures/rubber/rubber-honeycomb-runner/rubber-honeycomb-runner_height.png",
+        "albedo_64": "textures_native_low/rubber/rubber-honeycomb-runner_psx_64.png"
+      }
+    },
+    {
+      "id": "vulcanized-belt-splice",
+      "category": "rubber",
+      "suggested_repeat_m": 1.4,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/rubber/vulcanized-belt-splice/vulcanized-belt-splice_albedo.png",
+        "normal": "textures/rubber/vulcanized-belt-splice/vulcanized-belt-splice_normal.png",
+        "roughness": "textures/rubber/vulcanized-belt-splice/vulcanized-belt-splice_roughness.png",
+        "height": "textures/rubber/vulcanized-belt-splice/vulcanized-belt-splice_height.png",
+        "albedo_64": "textures_native_low/rubber/vulcanized-belt-splice_psx_64.png"
+      }
+    },
+    {
+      "id": "basalt-setts",
+      "category": "stone",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/stone/basalt-setts/basalt-setts_albedo.png",
+        "normal": "textures/stone/basalt-setts/basalt-setts_normal.png",
+        "roughness": "textures/stone/basalt-setts/basalt-setts_roughness.png",
+        "height": "textures/stone/basalt-setts/basalt-setts_height.png",
+        "albedo_64": "textures_native_low/stone/basalt-setts_psx_64.png"
+      }
+    },
+    {
+      "id": "chiseled-quarry-stone",
+      "category": "stone",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/stone/chiseled-quarry-stone/chiseled-quarry-stone_albedo.png",
+        "normal": "textures/stone/chiseled-quarry-stone/chiseled-quarry-stone_normal.png",
+        "roughness": "textures/stone/chiseled-quarry-stone/chiseled-quarry-stone_roughness.png",
+        "height": "textures/stone/chiseled-quarry-stone/chiseled-quarry-stone_height.png",
+        "albedo_64": "textures_native_low/stone/chiseled-quarry-stone_psx_64.png"
+      }
+    },
+    {
+      "id": "coursed-rubble-wall",
+      "category": "stone",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/stone/coursed-rubble-wall/coursed-rubble-wall_albedo.png",
+        "normal": "textures/stone/coursed-rubble-wall/coursed-rubble-wall_normal.png",
+        "roughness": "textures/stone/coursed-rubble-wall/coursed-rubble-wall_roughness.png",
+        "height": "textures/stone/coursed-rubble-wall/coursed-rubble-wall_height.png",
+        "albedo_64": "textures_native_low/stone/coursed-rubble-wall_psx_64.png"
+      }
+    },
+    {
+      "id": "dressed-granite-ashlar",
+      "category": "stone",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/stone/dressed-granite-ashlar/dressed-granite-ashlar_albedo.png",
+        "normal": "textures/stone/dressed-granite-ashlar/dressed-granite-ashlar_normal.png",
+        "roughness": "textures/stone/dressed-granite-ashlar/dressed-granite-ashlar_roughness.png",
+        "height": "textures/stone/dressed-granite-ashlar/dressed-granite-ashlar_height.png",
+        "albedo_64": "textures_native_low/stone/dressed-granite-ashlar_psx_64.png"
+      }
+    },
+    {
+      "id": "laminated-slate",
+      "category": "stone",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/stone/laminated-slate/laminated-slate_albedo.png",
+        "normal": "textures/stone/laminated-slate/laminated-slate_normal.png",
+        "roughness": "textures/stone/laminated-slate/laminated-slate_roughness.png",
+        "height": "textures/stone/laminated-slate/laminated-slate_height.png",
+        "albedo_64": "textures_native_low/stone/laminated-slate_psx_64.png"
+      }
+    },
+    {
+      "id": "rounded-canal-cobbles",
+      "category": "stone",
+      "suggested_repeat_m": 1.7,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/stone/rounded-canal-cobbles/rounded-canal-cobbles_albedo.png",
+        "normal": "textures/stone/rounded-canal-cobbles/rounded-canal-cobbles_normal.png",
+        "roughness": "textures/stone/rounded-canal-cobbles/rounded-canal-cobbles_roughness.png",
+        "height": "textures/stone/rounded-canal-cobbles/rounded-canal-cobbles_height.png",
+        "albedo_64": "textures_native_low/stone/rounded-canal-cobbles_psx_64.png"
+      }
+    },
+    {
+      "id": "travertine-drain-liner",
+      "category": "stone",
+      "suggested_repeat_m": 1.7,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/stone/travertine-drain-liner/travertine-drain-liner_albedo.png",
+        "normal": "textures/stone/travertine-drain-liner/travertine-drain-liner_normal.png",
+        "roughness": "textures/stone/travertine-drain-liner/travertine-drain-liner_roughness.png",
+        "height": "textures/stone/travertine-drain-liner/travertine-drain-liner_height.png",
+        "albedo_64": "textures_native_low/stone/travertine-drain-liner_psx_64.png"
+      }
+    },
+    {
+      "id": "veined-limestone",
+      "category": "stone",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/stone/veined-limestone/veined-limestone_albedo.png",
+        "normal": "textures/stone/veined-limestone/veined-limestone_normal.png",
+        "roughness": "textures/stone/veined-limestone/veined-limestone_roughness.png",
+        "height": "textures/stone/veined-limestone/veined-limestone_height.png",
+        "albedo_64": "textures_native_low/stone/veined-limestone_psx_64.png"
+      }
+    },
+    {
+      "id": "basketweave-ceramic-mosaic",
+      "category": "tile",
+      "suggested_repeat_m": 1.15,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/tile/basketweave-ceramic-mosaic/basketweave-ceramic-mosaic_albedo.png",
+        "normal": "textures/tile/basketweave-ceramic-mosaic/basketweave-ceramic-mosaic_normal.png",
+        "roughness": "textures/tile/basketweave-ceramic-mosaic/basketweave-ceramic-mosaic_roughness.png",
+        "height": "textures/tile/basketweave-ceramic-mosaic/basketweave-ceramic-mosaic_height.png",
+        "albedo_64": "textures_native_low/tile/basketweave-ceramic-mosaic_psx_64.png"
+      }
+    },
+    {
+      "id": "fluted-glass-block",
+      "category": "tile",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/tile/fluted-glass-block/fluted-glass-block_albedo.png",
+        "normal": "textures/tile/fluted-glass-block/fluted-glass-block_normal.png",
+        "roughness": "textures/tile/fluted-glass-block/fluted-glass-block_roughness.png",
+        "height": "textures/tile/fluted-glass-block/fluted-glass-block_height.png",
+        "albedo_64": "textures_native_low/tile/fluted-glass-block_psx_64.png"
+      }
+    },
+    {
+      "id": "fractured-porcelain",
+      "category": "tile",
+      "suggested_repeat_m": 1.4,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/tile/fractured-porcelain/fractured-porcelain_albedo.png",
+        "normal": "textures/tile/fractured-porcelain/fractured-porcelain_normal.png",
+        "roughness": "textures/tile/fractured-porcelain/fractured-porcelain_roughness.png",
+        "height": "textures/tile/fractured-porcelain/fractured-porcelain_height.png",
+        "albedo_64": "textures_native_low/tile/fractured-porcelain_psx_64.png"
+      }
+    },
+    {
+      "id": "glazed-cove-base",
+      "category": "tile",
+      "suggested_repeat_m": 1,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/tile/glazed-cove-base/glazed-cove-base_albedo.png",
+        "normal": "textures/tile/glazed-cove-base/glazed-cove-base_normal.png",
+        "roughness": "textures/tile/glazed-cove-base/glazed-cove-base_roughness.png",
+        "height": "textures/tile/glazed-cove-base/glazed-cove-base_height.png",
+        "albedo_64": "textures_native_low/tile/glazed-cove-base_psx_64.png"
+      }
+    },
+    {
+      "id": "glazed-utility-tile",
+      "category": "tile",
+      "suggested_repeat_m": 2,
+      "source": "OpenAI built-in ImageGen albedo; periodic crop and harmonization; derived surface maps",
+      "maps": {
+        "albedo": "textures/tile/glazed-utility-tile/glazed-utility-tile_albedo.png",
+        "normal": "textures/tile/glazed-utility-tile/glazed-utility-tile_normal.png",
+        "roughness": "textures/tile/glazed-utility-tile/glazed-utility-tile_roughness.png",
+        "height": "textures/tile/glazed-utility-tile/glazed-utility-tile_height.png",
+        "albedo_64": "textures_native_low/tile/glazed-utility-tile_psx_64.png"
+      }
+    },
+    {
+      "id": "octagon-and-dot-ceramic",
+      "category": "tile",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/tile/octagon-and-dot-ceramic/octagon-and-dot-ceramic_albedo.png",
+        "normal": "textures/tile/octagon-and-dot-ceramic/octagon-and-dot-ceramic_normal.png",
+        "roughness": "textures/tile/octagon-and-dot-ceramic/octagon-and-dot-ceramic_roughness.png",
+        "height": "textures/tile/octagon-and-dot-ceramic/octagon-and-dot-ceramic_height.png",
+        "albedo_64": "textures_native_low/tile/octagon-and-dot-ceramic_psx_64.png"
+      }
+    },
+    {
+      "id": "porcelain-hex-mosaic",
+      "category": "tile",
+      "suggested_repeat_m": 1.2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/tile/porcelain-hex-mosaic/porcelain-hex-mosaic_albedo.png",
+        "normal": "textures/tile/porcelain-hex-mosaic/porcelain-hex-mosaic_normal.png",
+        "roughness": "textures/tile/porcelain-hex-mosaic/porcelain-hex-mosaic_roughness.png",
+        "height": "textures/tile/porcelain-hex-mosaic/porcelain-hex-mosaic_height.png",
+        "albedo_64": "textures_native_low/tile/porcelain-hex-mosaic_psx_64.png"
+      }
+    },
+    {
+      "id": "sump-mosaic",
+      "category": "tile",
+      "suggested_repeat_m": 1,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/tile/sump-mosaic/sump-mosaic_albedo.png",
+        "normal": "textures/tile/sump-mosaic/sump-mosaic_normal.png",
+        "roughness": "textures/tile/sump-mosaic/sump-mosaic_roughness.png",
+        "height": "textures/tile/sump-mosaic/sump-mosaic_height.png",
+        "albedo_64": "textures_native_low/tile/sump-mosaic_psx_64.png"
+      }
+    },
+    {
+      "id": "terrazzo-slab-floor",
+      "category": "tile",
+      "suggested_repeat_m": 1.7,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/tile/terrazzo-slab-floor/terrazzo-slab-floor_albedo.png",
+        "normal": "textures/tile/terrazzo-slab-floor/terrazzo-slab-floor_normal.png",
+        "roughness": "textures/tile/terrazzo-slab-floor/terrazzo-slab-floor_roughness.png",
+        "height": "textures/tile/terrazzo-slab-floor/terrazzo-slab-floor_height.png",
+        "albedo_64": "textures_native_low/tile/terrazzo-slab-floor_psx_64.png"
+      }
+    },
+    {
+      "id": "crosswoven-fiberglass-wall",
+      "category": "wallpaper",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wallpaper/crosswoven-fiberglass-wall/crosswoven-fiberglass-wall_albedo.png",
+        "normal": "textures/wallpaper/crosswoven-fiberglass-wall/crosswoven-fiberglass-wall_normal.png",
+        "roughness": "textures/wallpaper/crosswoven-fiberglass-wall/crosswoven-fiberglass-wall_roughness.png",
+        "height": "textures/wallpaper/crosswoven-fiberglass-wall/crosswoven-fiberglass-wall_height.png",
+        "albedo_64": "textures_native_low/wallpaper/crosswoven-fiberglass-wall_psx_64.png"
+      }
+    },
+    {
+      "id": "embossed-vinyl-wallcovering",
+      "category": "wallpaper",
+      "suggested_repeat_m": 1.7,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wallpaper/embossed-vinyl-wallcovering/embossed-vinyl-wallcovering_albedo.png",
+        "normal": "textures/wallpaper/embossed-vinyl-wallcovering/embossed-vinyl-wallcovering_normal.png",
+        "roughness": "textures/wallpaper/embossed-vinyl-wallcovering/embossed-vinyl-wallcovering_roughness.png",
+        "height": "textures/wallpaper/embossed-vinyl-wallcovering/embossed-vinyl-wallcovering_height.png",
+        "albedo_64": "textures_native_low/wallpaper/embossed-vinyl-wallcovering_psx_64.png"
+      }
+    },
+    {
+      "id": "faded-diamond-wallpaper",
+      "category": "wallpaper",
+      "suggested_repeat_m": 1.75,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wallpaper/faded-diamond-wallpaper/faded-diamond-wallpaper_albedo.png",
+        "normal": "textures/wallpaper/faded-diamond-wallpaper/faded-diamond-wallpaper_normal.png",
+        "roughness": "textures/wallpaper/faded-diamond-wallpaper/faded-diamond-wallpaper_roughness.png",
+        "height": "textures/wallpaper/faded-diamond-wallpaper/faded-diamond-wallpaper_height.png",
+        "albedo_64": "textures_native_low/wallpaper/faded-diamond-wallpaper_psx_64.png"
+      }
+    },
+    {
+      "id": "flaking-paint-over-paper",
+      "category": "wallpaper",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wallpaper/flaking-paint-over-paper/flaking-paint-over-paper_albedo.png",
+        "normal": "textures/wallpaper/flaking-paint-over-paper/flaking-paint-over-paper_normal.png",
+        "roughness": "textures/wallpaper/flaking-paint-over-paper/flaking-paint-over-paper_roughness.png",
+        "height": "textures/wallpaper/flaking-paint-over-paper/flaking-paint-over-paper_height.png",
+        "albedo_64": "textures_native_low/wallpaper/flaking-paint-over-paper_psx_64.png"
+      }
+    },
+    {
+      "id": "service-office-pinstripe",
+      "category": "wallpaper",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wallpaper/service-office-pinstripe/service-office-pinstripe_albedo.png",
+        "normal": "textures/wallpaper/service-office-pinstripe/service-office-pinstripe_normal.png",
+        "roughness": "textures/wallpaper/service-office-pinstripe/service-office-pinstripe_roughness.png",
+        "height": "textures/wallpaper/service-office-pinstripe/service-office-pinstripe_height.png",
+        "albedo_64": "textures_native_low/wallpaper/service-office-pinstripe_psx_64.png"
+      }
+    },
+    {
+      "id": "utility-room-tile-print",
+      "category": "wallpaper",
+      "suggested_repeat_m": 1.7,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wallpaper/utility-room-tile-print/utility-room-tile-print_albedo.png",
+        "normal": "textures/wallpaper/utility-room-tile-print/utility-room-tile-print_normal.png",
+        "roughness": "textures/wallpaper/utility-room-tile-print/utility-room-tile-print_roughness.png",
+        "height": "textures/wallpaper/utility-room-tile-print/utility-room-tile-print_height.png",
+        "albedo_64": "textures_native_low/wallpaper/utility-room-tile-print_psx_64.png"
+      }
+    },
+    {
+      "id": "vinyl-wainscot-boiserie",
+      "category": "wallpaper",
+      "suggested_repeat_m": 1.7,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wallpaper/vinyl-wainscot-boiserie/vinyl-wainscot-boiserie_albedo.png",
+        "normal": "textures/wallpaper/vinyl-wainscot-boiserie/vinyl-wainscot-boiserie_normal.png",
+        "roughness": "textures/wallpaper/vinyl-wainscot-boiserie/vinyl-wainscot-boiserie_roughness.png",
+        "height": "textures/wallpaper/vinyl-wainscot-boiserie/vinyl-wainscot-boiserie_height.png",
+        "albedo_64": "textures_native_low/wallpaper/vinyl-wainscot-boiserie_psx_64.png"
+      }
+    },
+    {
+      "id": "cracked-plank-deck",
+      "category": "wood",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/cracked-plank-deck/cracked-plank-deck_albedo.png",
+        "normal": "textures/wood/cracked-plank-deck/cracked-plank-deck_normal.png",
+        "roughness": "textures/wood/cracked-plank-deck/cracked-plank-deck_roughness.png",
+        "height": "textures/wood/cracked-plank-deck/cracked-plank-deck_height.png",
+        "albedo_64": "textures_native_low/wood/cracked-plank-deck_psx_64.png"
+      }
+    },
+    {
+      "id": "cribbing-timber",
+      "category": "wood",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/cribbing-timber/cribbing-timber_albedo.png",
+        "normal": "textures/wood/cribbing-timber/cribbing-timber_normal.png",
+        "roughness": "textures/wood/cribbing-timber/cribbing-timber_roughness.png",
+        "height": "textures/wood/cribbing-timber/cribbing-timber_height.png",
+        "albedo_64": "textures_native_low/wood/cribbing-timber_psx_64.png"
+      }
+    },
+    {
+      "id": "diagonal-crate-boarding",
+      "category": "wood",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/diagonal-crate-boarding/diagonal-crate-boarding_albedo.png",
+        "normal": "textures/wood/diagonal-crate-boarding/diagonal-crate-boarding_normal.png",
+        "roughness": "textures/wood/diagonal-crate-boarding/diagonal-crate-boarding_roughness.png",
+        "height": "textures/wood/diagonal-crate-boarding/diagonal-crate-boarding_height.png",
+        "albedo_64": "textures_native_low/wood/diagonal-crate-boarding_psx_64.png"
+      }
+    },
+    {
+      "id": "end-grain-workshop-blocks",
+      "category": "wood",
+      "suggested_repeat_m": 1.4,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/end-grain-workshop-blocks/end-grain-workshop-blocks_albedo.png",
+        "normal": "textures/wood/end-grain-workshop-blocks/end-grain-workshop-blocks_normal.png",
+        "roughness": "textures/wood/end-grain-workshop-blocks/end-grain-workshop-blocks_roughness.png",
+        "height": "textures/wood/end-grain-workshop-blocks/end-grain-workshop-blocks_height.png",
+        "albedo_64": "textures_native_low/wood/end-grain-workshop-blocks_psx_64.png"
+      }
+    },
+    {
+      "id": "oriented-strand-board",
+      "category": "wood",
+      "suggested_repeat_m": 1.6,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/oriented-strand-board/oriented-strand-board_albedo.png",
+        "normal": "textures/wood/oriented-strand-board/oriented-strand-board_normal.png",
+        "roughness": "textures/wood/oriented-strand-board/oriented-strand-board_roughness.png",
+        "height": "textures/wood/oriented-strand-board/oriented-strand-board_height.png",
+        "albedo_64": "textures_native_low/wood/oriented-strand-board_psx_64.png"
+      }
+    },
+    {
+      "id": "painted-shiplap",
+      "category": "wood",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/painted-shiplap/painted-shiplap_albedo.png",
+        "normal": "textures/wood/painted-shiplap/painted-shiplap_normal.png",
+        "roughness": "textures/wood/painted-shiplap/painted-shiplap_roughness.png",
+        "height": "textures/wood/painted-shiplap/painted-shiplap_height.png",
+        "albedo_64": "textures_native_low/wood/painted-shiplap_psx_64.png"
+      }
+    },
+    {
+      "id": "splintered-sleeper-wood",
+      "category": "wood",
+      "suggested_repeat_m": 1.5,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/splintered-sleeper-wood/splintered-sleeper-wood_albedo.png",
+        "normal": "textures/wood/splintered-sleeper-wood/splintered-sleeper-wood_normal.png",
+        "roughness": "textures/wood/splintered-sleeper-wood/splintered-sleeper-wood_roughness.png",
+        "height": "textures/wood/splintered-sleeper-wood/splintered-sleeper-wood_height.png",
+        "albedo_64": "textures_native_low/wood/splintered-sleeper-wood_psx_64.png"
+      }
+    },
+    {
+      "id": "steel-strapped-timber",
+      "category": "wood",
+      "suggested_repeat_m": 1.8,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/steel-strapped-timber/steel-strapped-timber_albedo.png",
+        "normal": "textures/wood/steel-strapped-timber/steel-strapped-timber_normal.png",
+        "roughness": "textures/wood/steel-strapped-timber/steel-strapped-timber_roughness.png",
+        "height": "textures/wood/steel-strapped-timber/steel-strapped-timber_height.png",
+        "albedo_64": "textures_native_low/wood/steel-strapped-timber_psx_64.png"
+      }
+    },
+    {
+      "id": "waterlogged-plywood",
+      "category": "wood",
+      "suggested_repeat_m": 2,
+      "source": "periodic procedural artwork",
+      "maps": {
+        "albedo": "textures/wood/waterlogged-plywood/waterlogged-plywood_albedo.png",
+        "normal": "textures/wood/waterlogged-plywood/waterlogged-plywood_normal.png",
+        "roughness": "textures/wood/waterlogged-plywood/waterlogged-plywood_roughness.png",
+        "height": "textures/wood/waterlogged-plywood/waterlogged-plywood_height.png",
+        "albedo_64": "textures_native_low/wood/waterlogged-plywood_psx_64.png"
+      }
+    }
+  ],
+  "normal_format": "tangent-space OpenGL Y+",
+  "decals": [
+    "decals/oil-seep.png",
+    "decals/rust-runoff.png",
+    "decals/moss-patch.png",
+    "decals/lime-bloom.png",
+    "decals/conduit-id-c17.png",
+    "decals/drain-flow-marker.png",
+    "decals/floor-rubber-scuff.png",
+    "decals/water-ring-evaporation.png",
+    "decals/ceiling-seep-fan.png",
+    "decals/leaking-grease-trail.png",
+    "decals/damp-paint-blister.png",
+    "decals/wall-settlement-crack.png",
+    "decals/flaked-enamel-exposure.png",
+    "decals/sump-sediment-tide.png",
+    "decals/copper-pipe-leach.png",
+    "decals/maintenance-dust-prints.png",
+    "decals/spalled-bolt-seat.png",
+    "decals/soot-exhaust-plume.png",
+    "decals/electrical-voltage-warning.png",
+    "decals/confined-space-warning.png",
+    "decals/emergency-exit-left.png",
+    "decals/stair-access-down.png",
+    "decals/fire-hose-station.png",
+    "decals/isolation-valve-marker.png",
+    "decals/pump-number-stencil.png",
+    "decals/masonry-survey-cross.png",
+    "decals/lift-point-plate.png",
+    "decals/no-step-stencil.png",
+    "decals/rail-clearance-post.png",
+    "decals/safety-eyewash-marker.png",
+    "decals/weld-repair-seam.png",
+    "decals/anchor-plate-ghost.png",
+    "decals/cabinet-removed-outline.png",
+    "decals/drill-bit-walk.png",
+    "decals/forklift-fork-gouge.png",
+    "decals/wheeled-load-drag.png",
+    "decals/shattered-tile-impact.png",
+    "decals/concrete-core-plug.png",
+    "decals/epoxy-crack-stitch.png",
+    "decals/exposed-rebar-spall.png",
+    "decals/leaking-flange-halo.png",
+    "decals/burnt-terminal-arc.png",
+    "decals/lockout-hasp-tag.png",
+    "decals/ground-bond-symbol.png",
+    "decals/compressed-air-line-id.png",
+    "decals/breaker-circuit-card.png",
+    "decals/pump-valve-state-dial.png",
+    "decals/pressure-inspection-tag.png",
+    "decals/gauge-range-arc.png",
+    "decals/fuse-panel-label.png",
+    "decals/motor-terminal-map.png",
+    "decals/flush-point-identifier.png",
+    "decals/bearing-grease-point.png",
+    "decals/actuator-travel-scale.png",
+    "decals/restricted-hatch-ring.png",
+    "decals/rescue-tripod-position.png",
+    "decals/wheel-chock-zone.png",
+    "decals/overhead-clearance-rule.png",
+    "decals/emergency-stop-target.png",
+    "decals/hydrant-feed-marker.png",
+    "decals/ladder-inspection-punchcard.png",
+    "decals/forklift-blind-corner.png",
+    "decals/drain-sampling-point.png",
+    "decals/tripping-edge-cue.png",
+    "decals/approved-access-badge-reader.png",
+    "decals/isolate-upstream-diagram.png"
+  ],
+  "decal_groups": {
+    "surface-wear-and-wayfinding": [
+      "decals/oil-seep.png",
+      "decals/rust-runoff.png",
+      "decals/moss-patch.png",
+      "decals/lime-bloom.png",
+      "decals/conduit-id-c17.png",
+      "decals/drain-flow-marker.png",
+      "decals/floor-rubber-scuff.png",
+      "decals/water-ring-evaporation.png",
+      "decals/ceiling-seep-fan.png",
+      "decals/leaking-grease-trail.png",
+      "decals/damp-paint-blister.png",
+      "decals/wall-settlement-crack.png",
+      "decals/flaked-enamel-exposure.png",
+      "decals/sump-sediment-tide.png",
+      "decals/copper-pipe-leach.png",
+      "decals/maintenance-dust-prints.png",
+      "decals/spalled-bolt-seat.png",
+      "decals/soot-exhaust-plume.png",
+      "decals/electrical-voltage-warning.png",
+      "decals/confined-space-warning.png",
+      "decals/emergency-exit-left.png",
+      "decals/stair-access-down.png",
+      "decals/fire-hose-station.png",
+      "decals/isolation-valve-marker.png",
+      "decals/pump-number-stencil.png",
+      "decals/masonry-survey-cross.png",
+      "decals/lift-point-plate.png",
+      "decals/no-step-stencil.png",
+      "decals/rail-clearance-post.png",
+      "decals/safety-eyewash-marker.png"
+    ],
+    "damage-and-repair": [
+      "decals/weld-repair-seam.png",
+      "decals/anchor-plate-ghost.png",
+      "decals/cabinet-removed-outline.png",
+      "decals/drill-bit-walk.png",
+      "decals/forklift-fork-gouge.png",
+      "decals/wheeled-load-drag.png",
+      "decals/shattered-tile-impact.png",
+      "decals/concrete-core-plug.png",
+      "decals/epoxy-crack-stitch.png",
+      "decals/exposed-rebar-spall.png",
+      "decals/leaking-flange-halo.png",
+      "decals/burnt-terminal-arc.png"
+    ],
+    "plant-controls-and-identification": [
+      "decals/lockout-hasp-tag.png",
+      "decals/ground-bond-symbol.png",
+      "decals/compressed-air-line-id.png",
+      "decals/breaker-circuit-card.png",
+      "decals/pump-valve-state-dial.png",
+      "decals/pressure-inspection-tag.png",
+      "decals/gauge-range-arc.png",
+      "decals/fuse-panel-label.png",
+      "decals/motor-terminal-map.png",
+      "decals/flush-point-identifier.png",
+      "decals/bearing-grease-point.png",
+      "decals/actuator-travel-scale.png"
+    ],
+    "access-and-worksite-marking": [
+      "decals/restricted-hatch-ring.png",
+      "decals/rescue-tripod-position.png",
+      "decals/wheel-chock-zone.png",
+      "decals/overhead-clearance-rule.png",
+      "decals/emergency-stop-target.png",
+      "decals/hydrant-feed-marker.png",
+      "decals/ladder-inspection-punchcard.png",
+      "decals/forklift-blind-corner.png",
+      "decals/drain-sampling-point.png",
+      "decals/tripping-edge-cue.png",
+      "decals/approved-access-badge-reader.png",
+      "decals/isolate-upstream-diagram.png"
+    ]
+  }
+}

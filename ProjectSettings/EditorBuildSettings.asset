@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/LevelDesignScenes/LVL1 Greybox.unity
-    guid: 9de7353a5f9b2bf4fbdfd4c610af5c12
+    path: Assets/Scenes/LevelDesignScenes/TestLevel.unity
+    guid: 7be9d766a97b0a04d98af4c462827d56
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

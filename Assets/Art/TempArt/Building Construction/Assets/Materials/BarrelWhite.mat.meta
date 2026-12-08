@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 67ef0b748d9bdc84c9c563905eafe12a
+timeCreated: 1525464529
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 108549
+  packageName: Building Construction
+  packageVersion: 1.1
+  assetPath: Assets/Building Construction/Assets/Materials/BarrelWhite.mat
+  uploadId: 244533

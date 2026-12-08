@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e0228630d5c29894f90e7abdfed57bd9
+timeCreated: 1514390279
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 108549
+  packageName: Building Construction
+  packageVersion: 1.1
+  assetPath: Assets/Building Construction/Assets/Prefabs/BricksCube.prefab
+  uploadId: 244533

@@ -93,21 +93,9 @@ public class MovementSettings : ScriptableObject
 
 
     [Header("Dash")]
-    [Min(1), Tooltip("Number of dash charges.")]
-    [SerializeField] private int maxDashCharges = 3;
-    public int MaxDashCharges => maxDashCharges;
-
-    [Min(0.01f), Tooltip("Seconds to refill one charge normally.")]
-    [SerializeField] private float dashRechargeTime = 1.5f;
-    public float DashRechargeTime => dashRechargeTime;
-
-    [Min(0.01f), Tooltip("Seconds to refill one charge when penalized (in the air too long).")]
-    [SerializeField] private float dashRechargeTimeSlow = 3f;
-    public float DashRechargeTimeSlow => dashRechargeTimeSlow;
-
-    [Min(0), Tooltip("Seconds the player can stay in the air before the dash recharges at dashRechargeTimeSlow. (s)")]
-    [SerializeField] private float durationUntilSlowRecharge = 5f;
-    public float DurationUntilSlowRecharge => durationUntilSlowRecharge;
+    [Min(0), Tooltip("Seconds after a dash before another is allowed. You get one dash per airtime; landing re-arms it, but not until this cooldown has run out. (s)")]
+    [SerializeField] private float dashCooldown = 1f;
+    public float DashCooldown => dashCooldown;
 
     [Min(0), Tooltip("Speed the dash adds. (m/s)")]
     [SerializeField] private float dashSpeed = 10f;

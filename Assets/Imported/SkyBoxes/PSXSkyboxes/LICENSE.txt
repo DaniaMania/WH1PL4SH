@@ -1,0 +1,27 @@
+PSX Skyboxes Vol.1 - License
+Publisher: Lime730
+
+By purchasing or downloading this asset pack (including the free sample) you receive a non-exclusive,
+worldwide, perpetual license to use it under the following terms.
+
+ALLOWED
+- Use the skyboxes, cube maps, panoramas, materials, shaders, scripts and scenes in unlimited personal and
+  commercial projects (games, apps, films, videos, trailers, renders) on any platform.
+- Modify, recolor, combine and adapt the assets as needed for those projects.
+- Ship the assets as part of your compiled / packaged project, where end users cannot easily extract them
+  as standalone source files.
+
+NOT ALLOWED
+- Reselling, redistributing, sublicensing, sharing or giving away the assets themselves, original or
+  modified, as standalone files or as part of another asset pack, skybox or texture library, template,
+  kit or tool, whether paid or free.
+- Uploading the source files to public repositories, marketplaces or asset sharing sites.
+
+Credit is appreciated but not required.
+
+AI DISCLOSURE
+The skies were rendered in Blender (Cycles) from procedural 3D scenes - volumetric clouds, physical sky model, modeled silhouettes - that are built by scripts written with the help of generative AI tools; the PS1 post-process, shaders, scripts, demo scenes and documentation were also created with the help of generative AI tools. No image generation model was used. The publisher directed the design and reviewed every asset.
+
+Full pack: https://limes730.itch.io/psx-skyboxes
+
+THE ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

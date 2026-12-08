@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: DefaultMovement
   m_EditorClassIdentifier: Assembly-CSharp::MovementSettings
   walkGroundSpeed: 15
-  walkGroundAcceleration: 100
-  walkAirAcceleration: 50
+  walkGroundAcceleration: 150
+  walkAirAcceleration: 100
   walkFriction: 50
   airBrake: 50
   airOverspeedHalfLife: 2
@@ -32,14 +32,11 @@ MonoBehaviour:
   groundLayers:
     serializedVersion: 2
     m_Bits: 55
-  maxDashCharges: 3
-  dashRechargeTime: 2
-  dashRechargeTimeSlow: 3
-  durationUntilSlowRecharge: 5
+  dashCooldown: 1
   dashSpeed: 20
   dashRedirect: 1
   dashDirectionMode: 1
   flattenBackDash: 0
   dashDuration: 0.2
-  dashCancelsFall: 0
+  dashCancelsFall: 1
   dashLocksMovement: 1

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5b356044eb8b7324db6feb198ed0f39a
+timeCreated: 1514390006
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 108549
+  packageName: Building Construction
+  packageVersion: 1.1
+  assetPath: Assets/Building Construction/Assets/Prefabs/Fence.prefab
+  uploadId: 244533

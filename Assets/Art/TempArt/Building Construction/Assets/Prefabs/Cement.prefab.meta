@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 76630d8c98e2eed4b84ee9bc6a41584d
+timeCreated: 1525705394
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 108549
+  packageName: Building Construction
+  packageVersion: 1.1
+  assetPath: Assets/Building Construction/Assets/Prefabs/Cement.prefab
+  uploadId: 244533

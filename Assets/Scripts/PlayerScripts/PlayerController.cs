@@ -4,6 +4,13 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using Unity.VectorGraphics;
 
+// Snapshot of the dash gate, so Coilback can record and restore it
+public struct DashState
+{
+    public bool Spent;              // dashed since last touching the ground
+    public float CooldownRemaining; // seconds until another dash is allowed
+}
+
 public class PlayerController : MonoBehaviour
 {
     private Vector2 _moveInput;
@@ -14,9 +21,9 @@ public class PlayerController : MonoBehaviour
 
     // Dash state
     private bool _dashQueued;
-    private float _dashCharge;
+    private bool _dashSpent;        // dashed since last touching the ground
+    private float _dashCooldown;    // seconds left before another dash is allowed
     private float _dashEndTime;
-    private float _airTime;
 
     // Landing detection
     private bool _wasGrounded = true;
@@ -43,8 +50,6 @@ public class PlayerController : MonoBehaviour
     {
         // lock cursor to the middle of the screen (lock mode = locked caused cursor to not be visible as well)
         Cursor.lockState = CursorLockMode.Locked;
-
-        _dashCharge = movement.MaxDashCharges;
     }
     void Update()
     {
@@ -74,7 +79,7 @@ public class PlayerController : MonoBehaviour
 
         CheckGround();
         CheckLanding();
-        RechargeDash();
+        UpdateDashAvailability();
 
         Vector3 wishDirection = GetWishDirection(_moveInput);
         Vector3 currentVelocity = rb.linearVelocity;
@@ -210,27 +215,24 @@ public class PlayerController : MonoBehaviour
         return currentVertical - movement.Gravity * Time.fixedDeltaTime;
     }
 
-    // Dash recharges at the normal rate on the ground and for the first DurationUntilSlowRecharge seconds in the air, then slowly
-    private void RechargeDash()
+    // One dash per airtime: touching the ground re-arms it, but it stays locked until the cooldown from the last dash runs out.
+    // Touching ground during the cooldown still counts; the dash becomes usable the moment the cooldown ends.
+    private void UpdateDashAvailability()
     {
         if (_isGrounded)
-            _airTime = 0f;
-        else
-            _airTime += Time.fixedDeltaTime;
+            _dashSpent = false;
 
-        float rechargeTime = _airTime < movement.DurationUntilSlowRecharge
-            ? movement.DashRechargeTime
-            : movement.DashRechargeTimeSlow;
-
-        _dashCharge = Mathf.Min(_dashCharge + Time.fixedDeltaTime / rechargeTime, movement.MaxDashCharges);
+        if (_dashCooldown > 0f)
+            _dashCooldown = Mathf.Max(0f, _dashCooldown - Time.fixedDeltaTime);
     }
 
     private bool TryConsumeDash()
     {
-        if (_dashQueued && _dashCharge >= 1)
+        if (_dashQueued && CanDash)
         {
             _dashQueued = false;
-            _dashCharge -= 1;
+            _dashSpent = true;
+            _dashCooldown = movement.DashCooldown;
             return true;
         }
         _dashQueued = false;
@@ -372,10 +374,20 @@ public class PlayerController : MonoBehaviour
     // Reveal values so it can be used in DevTools / UI / Coilback
     public bool IsGrounded => _isGrounded;
 
-    public float DashCharge
+    public bool CanDash => !_dashSpent && _dashCooldown <= 0f;
+
+    // 0 right after a dash, 1 once the cooldown is over
+    public float DashCooldownProgress =>
+        movement.DashCooldown <= 0f ? 1f : 1f - _dashCooldown / movement.DashCooldown;
+
+    public DashState Dash
     {
-        get { return _dashCharge; }
-        set { _dashCharge = value; }
+        get => new DashState { Spent = _dashSpent, CooldownRemaining = _dashCooldown };
+        set
+        {
+            _dashSpent = value.Spent;
+            _dashCooldown = value.CooldownRemaining;
+        }
     }
 
     public float HorizontalSpeed => new Vector3(rb.linearVelocity.x, 0, rb.linearVelocity.z).magnitude;

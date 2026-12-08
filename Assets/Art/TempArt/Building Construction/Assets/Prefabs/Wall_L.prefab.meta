@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2e6ccd81eb048f24eb7ddaf08f0e41c5
+timeCreated: 1514389219
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 108549
+  packageName: Building Construction
+  packageVersion: 1.1
+  assetPath: Assets/Building Construction/Assets/Prefabs/Wall_L.prefab
+  uploadId: 244533

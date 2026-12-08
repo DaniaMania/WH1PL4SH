@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a1457f816e1f61a478cbc38022863c34
+timeCreated: 1514389871
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 108549
+  packageName: Building Construction
+  packageVersion: 1.1
+  assetPath: Assets/Building Construction/Assets/Prefabs/WallFrame.prefab
+  uploadId: 244533

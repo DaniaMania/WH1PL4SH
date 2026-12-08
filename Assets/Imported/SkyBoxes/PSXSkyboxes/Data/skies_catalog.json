@@ -1,0 +1,5131 @@
+{
+ "name": "PSX Skyboxes Vol.1",
+ "categories": [
+  "Night",
+  "Horror",
+  "Day",
+  "Weather",
+  "Special"
+ ],
+ "cube_sizes": [
+  512,
+  256
+ ],
+ "panorama": [
+  2048,
+  1024
+ ],
+ "note": "PS1 style skyboxes. Cube faces: OpenGL convention (px nx py ny pz nz, row 0 = top). 'light' = the scene light used by the demos (sun azimuth from north towards east / elevation in degrees, ambient, fog). 'probes' = expected colors at a few directions (engine orientation tests).",
+ "skies": {
+  "PSXS_Night_ClearStars": {
+   "category": "Night",
+   "name": "Clear Night",
+   "note": "Starry night, milky way, no moon",
+   "colors": 14,
+   "max_colors": 24,
+   "free": true,
+   "tags": [
+    "night",
+    "stars"
+   ],
+   "animated": true,
+   "anim": {
+    "twinkle": {
+     "amount": 0.85,
+     "threshold": 0.35,
+     "speed": 3.0
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -160.0,
+     "el": 60.0,
+     "color": "#5a6a9a",
+     "energy": 0.25
+    },
+    "ambient": {
+     "color": "#26304c",
+     "energy": 0.7
+    },
+    "fog": {
+     "color": "#1e2b49",
+     "density": 0.018
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       24,
+       33,
+       66
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       24,
+       33,
+       66
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       0,
+       8,
+       16
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       24,
+       33,
+       66
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       24,
+       33,
+       66
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       41,
+       49,
+       74
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       41,
+       49,
+       74
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       0,
+       8,
+       16
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       41,
+       49,
+       74
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       41,
+       49,
+       74
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Night/PSXS_Night_ClearStars_512.png",
+     "256": "Textures/Cubemaps/256/Night/PSXS_Night_ClearStars_256.png"
+    },
+    "material": "Materials/Night/M_PSXS_Night_ClearStars.mat",
+    "material_animated": "Materials/Night/M_PSXS_Night_ClearStars_Animated.mat"
+   }
+  },
+  "PSXS_Night_FullMoon": {
+   "category": "Night",
+   "name": "Full Moon",
+   "note": "Bright full moon, moonlit thin clouds",
+   "colors": 22,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "night",
+    "moon",
+    "clouds"
+   ],
+   "animated": true,
+   "anim": {
+    "twinkle": {
+     "amount": 0.8,
+     "threshold": 0.35,
+     "speed": 2.5,
+     "exclude": [
+      140,
+      34,
+      6
+     ]
+    },
+    "clouds": {
+     "color": "#8a9cc4",
+     "opacity": 0.35,
+     "coverage": 0.35,
+     "speed": 1.2,
+     "scale": 1.0
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 140.0,
+     "el": 34.0,
+     "color": "#a8b8e0",
+     "energy": 0.75
+    },
+    "ambient": {
+     "color": "#2c3a5e",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#253960",
+     "density": 0.016
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       24,
+       41,
+       82
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       24,
+       41,
+       82
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       8,
+       16,
+       41
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       0,
+       8,
+       16
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       33,
+       41,
+       82
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       24,
+       41,
+       82
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       41,
+       66,
+       107
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       41,
+       66,
+       107
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       8,
+       24,
+       49
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       0,
+       8,
+       16
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       41,
+       66,
+       107
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       41,
+       66,
+       107
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Night/PSXS_Night_FullMoon_512.png",
+     "256": "Textures/Cubemaps/256/Night/PSXS_Night_FullMoon_256.png"
+    },
+    "material": "Materials/Night/M_PSXS_Night_FullMoon.mat",
+    "material_animated": "Materials/Night/M_PSXS_Night_FullMoon_Animated.mat"
+   }
+  },
+  "PSXS_Night_BloodMoon": {
+   "category": "Night",
+   "name": "Blood Moon",
+   "note": "Huge red moon behind torn clouds",
+   "colors": 15,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "night",
+    "moon",
+    "horror",
+    "red"
+   ],
+   "animated": true,
+   "anim": {
+    "twinkle": {
+     "amount": 0.7,
+     "threshold": 0.3,
+     "speed": 2.0,
+     "exclude": [
+      -28,
+      24,
+      9
+     ]
+    },
+    "clouds": {
+     "color": "#1c0606",
+     "opacity": 0.55,
+     "coverage": 0.4,
+     "speed": 1.6,
+     "scale": 0.8
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -28.0,
+     "el": 24.0,
+     "color": "#c84a32",
+     "energy": 0.8
+    },
+    "ambient": {
+     "color": "#3a1414",
+     "energy": 0.7
+    },
+    "fog": {
+     "color": "#3f0e0a",
+     "density": 0.02
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       49,
+       8,
+       8
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       49,
+       8,
+       8
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       24,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       49,
+       8,
+       8
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       49,
+       8,
+       8
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       74,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       74,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       24,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       74,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       107,
+       33,
+       16
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Night/PSXS_Night_BloodMoon_512.png",
+     "256": "Textures/Cubemaps/256/Night/PSXS_Night_BloodMoon_256.png"
+    },
+    "material": "Materials/Night/M_PSXS_Night_BloodMoon.mat",
+    "material_animated": "Materials/Night/M_PSXS_Night_BloodMoon_Animated.mat"
+   }
+  },
+  "PSXS_Night_Cloudy": {
+   "category": "Night",
+   "name": "Cloudy Night",
+   "note": "Heavy night clouds, moon glow behind them",
+   "colors": 21,
+   "max_colors": 40,
+   "free": false,
+   "tags": [
+    "night",
+    "clouds"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#3a4458",
+     "opacity": 0.5,
+     "coverage": 0.55,
+     "speed": 2.0,
+     "scale": 0.9
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -60.0,
+     "el": 40.0,
+     "color": "#7a88a8",
+     "energy": 0.35
+    },
+    "ambient": {
+     "color": "#20283a",
+     "energy": 0.7
+    },
+    "fog": {
+     "color": "#283143",
+     "density": 0.022
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       33,
+       41,
+       57
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       33,
+       41,
+       57
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       33,
+       41,
+       57
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       0,
+       0,
+       8
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       33,
+       41,
+       57
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       33,
+       41,
+       57
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       41,
+       49,
+       74
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       49,
+       57,
+       90
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       33,
+       41,
+       57
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       0,
+       0,
+       8
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       41,
+       49,
+       74
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       49,
+       57,
+       90
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Night/PSXS_Night_Cloudy_512.png",
+     "256": "Textures/Cubemaps/256/Night/PSXS_Night_Cloudy_256.png"
+    },
+    "material": "Materials/Night/M_PSXS_Night_Cloudy.mat",
+    "material_animated": "Materials/Night/M_PSXS_Night_Cloudy_Animated.mat"
+   }
+  },
+  "PSXS_Night_Aurora": {
+   "category": "Night",
+   "name": "Aurora",
+   "note": "Green and violet aurora curtains over a starry sky",
+   "colors": 18,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "night",
+    "stars",
+    "aurora"
+   ],
+   "animated": true,
+   "anim": {
+    "twinkle": {
+     "amount": 0.8,
+     "threshold": 0.45,
+     "speed": 3.0
+    },
+    "wave": {
+     "strength": 0.035,
+     "band": [
+      12,
+      70
+     ],
+     "speed": 0.6
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 10.0,
+     "el": 35.0,
+     "color": "#3ac88a",
+     "energy": 0.4
+    },
+    "ambient": {
+     "color": "#143a34",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#061814",
+     "density": 0.016
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       0,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       0,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       0,
+       8,
+       8
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       0,
+       8,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       0,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       0,
+       8,
+       0
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       0,
+       8,
+       8
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       16,
+       33,
+       41
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       0,
+       8,
+       8
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       0,
+       8,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       16,
+       33,
+       41
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       0,
+       8,
+       0
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Night/PSXS_Night_Aurora_512.png",
+     "256": "Textures/Cubemaps/256/Night/PSXS_Night_Aurora_256.png"
+    },
+    "material": "Materials/Night/M_PSXS_Night_Aurora.mat",
+    "material_animated": "Materials/Night/M_PSXS_Night_Aurora_Animated.mat"
+   }
+  },
+  "PSXS_Horror_ThickFog": {
+   "category": "Horror",
+   "name": "Thick Fog",
+   "note": "Dense grey fog, no horizon, no sun",
+   "colors": 12,
+   "max_colors": 16,
+   "free": true,
+   "tags": [
+    "fog",
+    "horror",
+    "overcast"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#9a9da2",
+     "opacity": 0.35,
+     "coverage": 0.6,
+     "speed": 1.5,
+     "scale": 1.4
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 70.0,
+     "el": 30.0,
+     "color": "#8a8c90",
+     "energy": 0.35
+    },
+    "ambient": {
+     "color": "#7a7d82",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#484a4d",
+     "density": 0.09
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       74,
+       74,
+       82
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       74,
+       74,
+       82
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       140,
+       140,
+       148
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       41,
+       41,
+       41
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       74,
+       74,
+       82
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       74,
+       74,
+       82
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       41,
+       41,
+       41
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       74,
+       74,
+       82
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       140,
+       140,
+       148
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       41,
+       41,
+       41
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       74,
+       74,
+       82
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       74,
+       74,
+       82
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Horror/PSXS_Horror_ThickFog_512.png",
+     "256": "Textures/Cubemaps/256/Horror/PSXS_Horror_ThickFog_256.png"
+    },
+    "material": "Materials/Horror/M_PSXS_Horror_ThickFog.mat",
+    "material_animated": "Materials/Horror/M_PSXS_Horror_ThickFog_Animated.mat"
+   }
+  },
+  "PSXS_Horror_RedSky": {
+   "category": "Horror",
+   "name": "Red Sky",
+   "note": "Blood red sky, black eclipsed sun, smeared clouds",
+   "colors": 13,
+   "max_colors": 24,
+   "free": false,
+   "tags": [
+    "horror",
+    "red",
+    "eclipse"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#1e0404",
+     "opacity": 0.5,
+     "coverage": 0.45,
+     "speed": 2.5,
+     "scale": 0.7
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 15.0,
+     "el": 28.0,
+     "color": "#e0502a",
+     "energy": 0.7
+    },
+    "ambient": {
+     "color": "#4a1210",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#7e1f11",
+     "density": 0.03
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       90,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       90,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       24,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       16,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       90,
+       16,
+       8
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       90,
+       16,
+       8
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       148,
+       41,
+       24
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       148,
+       41,
+       24
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       33,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       16,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       148,
+       41,
+       24
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       148,
+       41,
+       24
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Horror/PSXS_Horror_RedSky_512.png",
+     "256": "Textures/Cubemaps/256/Horror/PSXS_Horror_RedSky_256.png"
+    },
+    "material": "Materials/Horror/M_PSXS_Horror_RedSky.mat",
+    "material_animated": "Materials/Horror/M_PSXS_Horror_RedSky_Animated.mat"
+   }
+  },
+  "PSXS_Horror_ToxicFog": {
+   "category": "Horror",
+   "name": "Toxic Fog",
+   "note": "Sickly green poison fog, sun drowned in haze",
+   "colors": 14,
+   "max_colors": 24,
+   "free": false,
+   "tags": [
+    "horror",
+    "fog",
+    "green",
+    "toxic"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#9cae48",
+     "opacity": 0.4,
+     "coverage": 0.55,
+     "speed": 1.6,
+     "scale": 1.2
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -120.0,
+     "el": 22.0,
+     "color": "#b8c460",
+     "energy": 0.6
+    },
+    "ambient": {
+     "color": "#3a4418",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#4d6f0f",
+     "density": 0.05
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       74,
+       107,
+       16
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       74,
+       107,
+       16
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       33,
+       57,
+       0
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       8,
+       8,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       74,
+       107,
+       16
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       74,
+       107,
+       16
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       41,
+       57,
+       8
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       74,
+       107,
+       16
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       33,
+       57,
+       0
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       8,
+       8,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       74,
+       107,
+       16
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       74,
+       107,
+       16
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Horror/PSXS_Horror_ToxicFog_512.png",
+     "256": "Textures/Cubemaps/256/Horror/PSXS_Horror_ToxicFog_256.png"
+    },
+    "material": "Materials/Horror/M_PSXS_Horror_ToxicFog.mat",
+    "material_animated": "Materials/Horror/M_PSXS_Horror_ToxicFog_Animated.mat"
+   }
+  },
+  "PSXS_Horror_Storm": {
+   "category": "Horror",
+   "name": "Lightning Storm",
+   "note": "Low storm clouds, glowing with lightning",
+   "colors": 16,
+   "max_colors": 48,
+   "free": false,
+   "tags": [
+    "storm",
+    "lightning",
+    "clouds",
+    "horror"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#14121a",
+     "opacity": 0.55,
+     "coverage": 0.5,
+     "speed": 4.0,
+     "scale": 0.8
+    },
+    "lightning": {
+     "color": "#d8dcff",
+     "interval": 4.5,
+     "strength": 1.4
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 55.0,
+     "el": 40.0,
+     "color": "#6a6a90",
+     "energy": 0.35
+    },
+    "ambient": {
+     "color": "#22202c",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#24212d",
+     "density": 0.03
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       33,
+       33,
+       41
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       33,
+       33,
+       41
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       33,
+       33,
+       41
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       0,
+       0,
+       8
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       33,
+       33,
+       41
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       33,
+       33,
+       41
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       33,
+       33,
+       41
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       24,
+       24,
+       41
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       33,
+       33,
+       41
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       0,
+       0,
+       8
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       33,
+       33,
+       49
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       33,
+       24,
+       41
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Horror/PSXS_Horror_Storm_512.png",
+     "256": "Textures/Cubemaps/256/Horror/PSXS_Horror_Storm_256.png"
+    },
+    "material": "Materials/Horror/M_PSXS_Horror_Storm.mat",
+    "material_animated": "Materials/Horror/M_PSXS_Horror_Storm_Animated.mat"
+   }
+  },
+  "PSXS_Horror_AshFall": {
+   "category": "Horror",
+   "name": "Ash Fall",
+   "note": "Smoke and falling ash, a fire glowing far away",
+   "colors": 23,
+   "max_colors": 40,
+   "free": false,
+   "tags": [
+    "horror",
+    "ash",
+    "fire",
+    "smoke"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#221c1a",
+     "opacity": 0.45,
+     "coverage": 0.5,
+     "speed": 2.0,
+     "scale": 1.0
+    },
+    "particles": {
+     "kind": "ash",
+     "color": "#c8beb4",
+     "density": 0.5,
+     "speed": 0.6
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 160.0,
+     "el": 12.0,
+     "color": "#d06a30",
+     "energy": 0.55
+    },
+    "ambient": {
+     "color": "#3a302a",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#6a3a21",
+     "density": 0.035
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       181,
+       99,
+       57
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       123,
+       49,
+       24
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       57,
+       24,
+       16
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       16,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       198,
+       189,
+       181
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       123,
+       49,
+       24
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       41,
+       24,
+       16
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       41,
+       24,
+       16
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       57,
+       24,
+       16
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       24,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       41,
+       24,
+       16
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       41,
+       24,
+       16
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Horror/PSXS_Horror_AshFall_512.png",
+     "256": "Textures/Cubemaps/256/Horror/PSXS_Horror_AshFall_256.png"
+    },
+    "material": "Materials/Horror/M_PSXS_Horror_AshFall.mat",
+    "material_animated": "Materials/Horror/M_PSXS_Horror_AshFall_Animated.mat"
+   }
+  },
+  "PSXS_Day_Clear": {
+   "category": "Day",
+   "name": "Clear Day",
+   "note": "Blue sky, high sun, small fair weather clouds",
+   "colors": 15,
+   "max_colors": 24,
+   "free": true,
+   "tags": [
+    "day",
+    "sun",
+    "clouds"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#ffffff",
+     "opacity": 0.45,
+     "coverage": 0.3,
+     "speed": 1.5,
+     "scale": 1.2
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 125.0,
+     "el": 52.0,
+     "color": "#fff0d0",
+     "energy": 1.2
+    },
+    "ambient": {
+     "color": "#8aa8d0",
+     "energy": 0.65
+    },
+    "fog": {
+     "color": "#9caeb5",
+     "density": 0.008
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       115,
+       148,
+       198
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       115,
+       148,
+       198
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       115,
+       148,
+       198
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       66,
+       82,
+       57
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       115,
+       148,
+       198
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       115,
+       148,
+       198
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       132,
+       165,
+       214
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       132,
+       165,
+       214
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       115,
+       148,
+       198
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       66,
+       82,
+       57
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       132,
+       165,
+       214
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       115,
+       148,
+       198
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Day/PSXS_Day_Clear_512.png",
+     "256": "Textures/Cubemaps/256/Day/PSXS_Day_Clear_256.png"
+    },
+    "material": "Materials/Day/M_PSXS_Day_Clear.mat",
+    "material_animated": "Materials/Day/M_PSXS_Day_Clear_Animated.mat"
+   }
+  },
+  "PSXS_Day_Overcast": {
+   "category": "Day",
+   "name": "Overcast",
+   "note": "Flat grey cloud cover, soft light",
+   "colors": 13,
+   "max_colors": 16,
+   "free": false,
+   "tags": [
+    "day",
+    "overcast",
+    "clouds"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#c8ccd0",
+     "opacity": 0.35,
+     "coverage": 0.5,
+     "speed": 2.0,
+     "scale": 1.0
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -30.0,
+     "el": 45.0,
+     "color": "#c8ccd0",
+     "energy": 0.6
+    },
+    "ambient": {
+     "color": "#a0a6ae",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#969ca5",
+     "density": 0.014
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       148,
+       156,
+       165
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       148,
+       156,
+       165
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       156,
+       165,
+       181
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       33,
+       33,
+       33
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       148,
+       156,
+       165
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       148,
+       156,
+       165
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       165,
+       165,
+       181
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       173,
+       181,
+       189
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       156,
+       165,
+       173
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       33,
+       33,
+       33
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       173,
+       181,
+       189
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       173,
+       181,
+       189
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Day/PSXS_Day_Overcast_512.png",
+     "256": "Textures/Cubemaps/256/Day/PSXS_Day_Overcast_256.png"
+    },
+    "material": "Materials/Day/M_PSXS_Day_Overcast.mat",
+    "material_animated": "Materials/Day/M_PSXS_Day_Overcast_Animated.mat"
+   }
+  },
+  "PSXS_Day_Sunset": {
+   "category": "Day",
+   "name": "Sunset",
+   "note": "Low orange sun, purple sky, streaky lit clouds",
+   "colors": 24,
+   "max_colors": 32,
+   "free": true,
+   "tags": [
+    "sunset",
+    "evening",
+    "sun"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#ff9a6a",
+     "opacity": 0.3,
+     "coverage": 0.35,
+     "speed": 1.0,
+     "scale": 0.9
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -95.0,
+     "el": 3.5,
+     "color": "#ffa060",
+     "energy": 1.0
+    },
+    "ambient": {
+     "color": "#6a4a6a",
+     "energy": 0.75
+    },
+    "fog": {
+     "color": "#a1726c",
+     "density": 0.012
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       82,
+       49,
+       49
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       82,
+       49,
+       49
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       74,
+       74,
+       107
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       24,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       82,
+       49,
+       49
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       82,
+       49,
+       49
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       132,
+       107,
+       132
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       255,
+       239,
+       173
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       74,
+       74,
+       107
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       24,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       165,
+       132,
+       156
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       206,
+       173,
+       173
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Day/PSXS_Day_Sunset_512.png",
+     "256": "Textures/Cubemaps/256/Day/PSXS_Day_Sunset_256.png"
+    },
+    "material": "Materials/Day/M_PSXS_Day_Sunset.mat",
+    "material_animated": "Materials/Day/M_PSXS_Day_Sunset_Animated.mat"
+   }
+  },
+  "PSXS_Day_Dawn": {
+   "category": "Day",
+   "name": "Dawn",
+   "note": "Pastel morning, sun on the horizon, mist",
+   "colors": 20,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "dawn",
+    "morning",
+    "sun",
+    "mist"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#ffc8c0",
+     "opacity": 0.3,
+     "coverage": 0.3,
+     "speed": 1.0,
+     "scale": 1.0
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 80.0,
+     "el": 2.0,
+     "color": "#ffd0b0",
+     "energy": 0.9
+    },
+    "ambient": {
+     "color": "#9a90a8",
+     "energy": 0.75
+    },
+    "fog": {
+     "color": "#b79e9b",
+     "density": 0.016
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       140,
+       140,
+       165
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       140,
+       140,
+       165
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       107,
+       123,
+       156
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       41,
+       41,
+       57
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       140,
+       140,
+       165
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       140,
+       140,
+       165
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       255,
+       247,
+       222
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       189,
+       173,
+       173
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       107,
+       123,
+       156
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       41,
+       41,
+       57
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       165,
+       156,
+       173
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       189,
+       173,
+       173
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Day/PSXS_Day_Dawn_512.png",
+     "256": "Textures/Cubemaps/256/Day/PSXS_Day_Dawn_256.png"
+    },
+    "material": "Materials/Day/M_PSXS_Day_Dawn.mat",
+    "material_animated": "Materials/Day/M_PSXS_Day_Dawn_Animated.mat"
+   }
+  },
+  "PSXS_Day_PurpleDusk": {
+   "category": "Day",
+   "name": "Purple Dusk",
+   "note": "Violet twilight, crescent moon, first stars",
+   "colors": 22,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "dusk",
+    "twilight",
+    "moon",
+    "stars"
+   ],
+   "animated": true,
+   "anim": {
+    "twinkle": {
+     "amount": 0.8,
+     "threshold": 0.55,
+     "speed": 2.5,
+     "exclude": [
+      -70,
+      22,
+      4
+     ]
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -80.0,
+     "el": 2.0,
+     "color": "#d080b0",
+     "energy": 0.6
+    },
+    "ambient": {
+     "color": "#5a3a72",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#8c4380",
+     "density": 0.014
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       90,
+       41,
+       123
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       90,
+       41,
+       123
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       16,
+       16,
+       49
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       8,
+       0,
+       16
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       90,
+       41,
+       123
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       90,
+       41,
+       123
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       173,
+       82,
+       165
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       173,
+       82,
+       165
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       16,
+       16,
+       49
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       8,
+       0,
+       16
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       173,
+       82,
+       165
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       173,
+       82,
+       165
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Day/PSXS_Day_PurpleDusk_512.png",
+     "256": "Textures/Cubemaps/256/Day/PSXS_Day_PurpleDusk_256.png"
+    },
+    "material": "Materials/Day/M_PSXS_Day_PurpleDusk.mat",
+    "material_animated": "Materials/Day/M_PSXS_Day_PurpleDusk_Animated.mat"
+   }
+  },
+  "PSXS_Weather_Rain": {
+   "category": "Weather",
+   "name": "Rain",
+   "note": "Grey rain clouds, rain curtains on the horizon",
+   "colors": 21,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "rain",
+    "overcast",
+    "weather"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#3a3e44",
+     "opacity": 0.45,
+     "coverage": 0.55,
+     "speed": 3.0,
+     "scale": 1.0
+    },
+    "particles": {
+     "kind": "rain",
+     "color": "#a8b0bc",
+     "density": 0.7,
+     "speed": 1.0
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 30.0,
+     "el": 50.0,
+     "color": "#8a9098",
+     "energy": 0.45
+    },
+    "ambient": {
+     "color": "#545a62",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#585d63",
+     "density": 0.03
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       57,
+       57,
+       66
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       57,
+       57,
+       66
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       49,
+       57,
+       66
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       16,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       57,
+       66,
+       74
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       57,
+       57,
+       66
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       90,
+       99,
+       107
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       74,
+       82,
+       90
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       57,
+       66,
+       74
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       16,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       132,
+       140,
+       140
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       115,
+       115,
+       123
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Weather/PSXS_Weather_Rain_512.png",
+     "256": "Textures/Cubemaps/256/Weather/PSXS_Weather_Rain_256.png"
+    },
+    "material": "Materials/Weather/M_PSXS_Weather_Rain.mat",
+    "material_animated": "Materials/Weather/M_PSXS_Weather_Rain_Animated.mat"
+   }
+  },
+  "PSXS_Weather_Snow": {
+   "category": "Weather",
+   "name": "Snowfall",
+   "note": "Pale snow clouds, drifting flakes",
+   "colors": 9,
+   "max_colors": 16,
+   "free": false,
+   "tags": [
+    "snow",
+    "winter",
+    "weather"
+   ],
+   "animated": true,
+   "anim": {
+    "particles": {
+     "kind": "snow",
+     "color": "#ffffff",
+     "density": 0.7,
+     "speed": 0.5
+    },
+    "clouds": {
+     "color": "#e4e8ee",
+     "opacity": 0.3,
+     "coverage": 0.5,
+     "speed": 1.0,
+     "scale": 1.0
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -50.0,
+     "el": 35.0,
+     "color": "#d8e0ec",
+     "energy": 0.6
+    },
+    "ambient": {
+     "color": "#a8b4c4",
+     "energy": 0.85
+    },
+    "fog": {
+     "color": "#69717b",
+     "density": 0.03
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       99,
+       107,
+       123
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       99,
+       107,
+       123
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       156,
+       165,
+       181
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       99,
+       107,
+       115
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       99,
+       107,
+       123
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       82,
+       90,
+       99
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       99,
+       107,
+       123
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       140,
+       148,
+       156
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       156,
+       165,
+       181
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       99,
+       107,
+       123
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       140,
+       148,
+       156
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       82,
+       90,
+       99
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Weather/PSXS_Weather_Snow_512.png",
+     "256": "Textures/Cubemaps/256/Weather/PSXS_Weather_Snow_256.png"
+    },
+    "material": "Materials/Weather/M_PSXS_Weather_Snow.mat",
+    "material_animated": "Materials/Weather/M_PSXS_Weather_Snow_Animated.mat"
+   }
+  },
+  "PSXS_Weather_Sandstorm": {
+   "category": "Weather",
+   "name": "Sandstorm",
+   "note": "Orange dust haze, blurred sun, sand bands",
+   "colors": 12,
+   "max_colors": 24,
+   "free": false,
+   "tags": [
+    "sand",
+    "desert",
+    "dust",
+    "weather"
+   ],
+   "animated": true,
+   "anim": {
+    "particles": {
+     "kind": "sand",
+     "color": "#e0b070",
+     "density": 0.8,
+     "speed": 1.2
+    },
+    "clouds": {
+     "color": "#b07a44",
+     "opacity": 0.4,
+     "coverage": 0.5,
+     "speed": 5.0,
+     "scale": 1.4
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -150.0,
+     "el": 26.0,
+     "color": "#f0c080",
+     "energy": 0.7
+    },
+    "ambient": {
+     "color": "#a07850",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#9b511c",
+     "density": 0.05
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       140,
+       82,
+       33
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       140,
+       82,
+       33
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       140,
+       82,
+       33
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       107,
+       49,
+       16
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       181,
+       115,
+       57
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       140,
+       82,
+       33
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       140,
+       82,
+       33
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       165,
+       90,
+       41
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       140,
+       82,
+       33
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       107,
+       49,
+       16
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       165,
+       90,
+       41
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       140,
+       82,
+       33
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Weather/PSXS_Weather_Sandstorm_512.png",
+     "256": "Textures/Cubemaps/256/Weather/PSXS_Weather_Sandstorm_256.png"
+    },
+    "material": "Materials/Weather/M_PSXS_Weather_Sandstorm.mat",
+    "material_animated": "Materials/Weather/M_PSXS_Weather_Sandstorm_Animated.mat"
+   }
+  },
+  "PSXS_Special_Space": {
+   "category": "Special",
+   "name": "Deep Space",
+   "note": "Nebulae, dense stars and a ringless gas giant",
+   "colors": 20,
+   "max_colors": 40,
+   "free": false,
+   "tags": [
+    "space",
+    "stars",
+    "planet"
+   ],
+   "animated": true,
+   "anim": {
+    "twinkle": {
+     "amount": 0.8,
+     "threshold": 0.4,
+     "speed": 3.0,
+     "exclude": [
+      35,
+      22,
+      13
+     ]
+    },
+    "rotate": 0.4
+   },
+   "light": {
+    "sun": {
+     "az": -60.0,
+     "el": 30.0,
+     "color": "#c8c0ff",
+     "energy": 0.7
+    },
+    "ambient": {
+     "color": "#201a3a",
+     "energy": 0.7
+    },
+    "fog": {
+     "color": "#0f0b20",
+     "density": 0.0
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       16,
+       8,
+       33
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       8,
+       8,
+       24
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       16,
+       8,
+       33
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       16,
+       8,
+       33
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       8,
+       8,
+       24
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       24,
+       24,
+       49
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       8,
+       8,
+       24
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       8,
+       8,
+       33
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       16,
+       8,
+       33
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       8,
+       0,
+       24
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       8,
+       8,
+       24
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       24,
+       16,
+       41
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Special/PSXS_Special_Space_512.png",
+     "256": "Textures/Cubemaps/256/Special/PSXS_Special_Space_256.png"
+    },
+    "material": "Materials/Special/M_PSXS_Special_Space.mat",
+    "material_animated": "Materials/Special/M_PSXS_Special_Space_Animated.mat"
+   }
+  },
+  "PSXS_Special_Hell": {
+   "category": "Special",
+   "name": "Hell",
+   "note": "Burning sky, fiery clouds, black smoke, lava glow",
+   "colors": 13,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "hell",
+    "fire",
+    "horror",
+    "red"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#2a0604",
+     "opacity": 0.5,
+     "coverage": 0.5,
+     "speed": 3.0,
+     "scale": 0.9
+    },
+    "particles": {
+     "kind": "embers",
+     "color": "#ffa040",
+     "density": 0.5,
+     "speed": 0.7
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 0.0,
+     "el": 10.0,
+     "color": "#ff7a2a",
+     "energy": 1.0
+    },
+    "ambient": {
+     "color": "#6a1a0a",
+     "energy": 0.85
+    },
+    "fog": {
+     "color": "#691705",
+     "density": 0.03
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       99,
+       24,
+       0
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       99,
+       24,
+       0
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       140,
+       33,
+       0
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       8,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       255,
+       140,
+       33
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       99,
+       24,
+       0
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       99,
+       24,
+       0
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       99,
+       24,
+       0
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       140,
+       33,
+       0
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       8,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       99,
+       24,
+       0
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       99,
+       24,
+       0
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Special/PSXS_Special_Hell_512.png",
+     "256": "Textures/Cubemaps/256/Special/PSXS_Special_Hell_256.png"
+    },
+    "material": "Materials/Special/M_PSXS_Special_Hell.mat",
+    "material_animated": "Materials/Special/M_PSXS_Special_Hell_Animated.mat"
+   }
+  },
+  "PSXS_Special_Dream": {
+   "category": "Special",
+   "name": "Dreamscape",
+   "note": "Pink and violet dream sky, twin moons, sparkles",
+   "colors": 21,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "dream",
+    "pastel",
+    "fantasy"
+   ],
+   "animated": true,
+   "anim": {
+    "twinkle": {
+     "amount": 0.9,
+     "threshold": 0.8,
+     "speed": 4.0,
+     "exclude": [
+      -40,
+      38,
+      8
+     ]
+    },
+    "wave": {
+     "strength": 0.02,
+     "band": [
+      8,
+      60
+     ],
+     "speed": 0.4
+    },
+    "clouds": {
+     "color": "#fff0fa",
+     "opacity": 0.3,
+     "coverage": 0.35,
+     "speed": 1.0,
+     "scale": 1.2
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -40.0,
+     "el": 38.0,
+     "color": "#ffd8f0",
+     "energy": 0.8
+    },
+    "ambient": {
+     "color": "#a080c0",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#d598dc",
+     "density": 0.014
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       189,
+       132,
+       222
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       214,
+       140,
+       222
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       99,
+       66,
+       165
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       123,
+       66,
+       165
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       189,
+       132,
+       222
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       189,
+       132,
+       222
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       214,
+       140,
+       222
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       247,
+       165,
+       239
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       99,
+       66,
+       165
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       123,
+       66,
+       165
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       231,
+       156,
+       231
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       214,
+       140,
+       222
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Special/PSXS_Special_Dream_512.png",
+     "256": "Textures/Cubemaps/256/Special/PSXS_Special_Dream_256.png"
+    },
+    "material": "Materials/Special/M_PSXS_Special_Dream.mat",
+    "material_animated": "Materials/Special/M_PSXS_Special_Dream_Animated.mat"
+   }
+  },
+  "PSXS_Special_RuinedCity": {
+   "category": "Special",
+   "name": "Ruined City",
+   "note": "Broken skyline all around, smoke, a few lights",
+   "colors": 11,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "city",
+    "ruins",
+    "silhouette",
+    "post-apocalyptic"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#3a2e32",
+     "opacity": 0.4,
+     "coverage": 0.45,
+     "speed": 1.5,
+     "scale": 1.0
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -100.0,
+     "el": 8.0,
+     "color": "#c88a60",
+     "energy": 0.6
+    },
+    "ambient": {
+     "color": "#4a3a40",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#201416",
+     "density": 0.02
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       24,
+       16,
+       16
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       33,
+       24,
+       24
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       49,
+       33,
+       33
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       24,
+       16,
+       16
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       33,
+       24,
+       24
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       24,
+       16,
+       16
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       66,
+       41,
+       49
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       49,
+       33,
+       33
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       24,
+       16,
+       16
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       49,
+       33,
+       33
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Special/PSXS_Special_RuinedCity_512.png",
+     "256": "Textures/Cubemaps/256/Special/PSXS_Special_RuinedCity_256.png"
+    },
+    "material": "Materials/Special/M_PSXS_Special_RuinedCity.mat",
+    "material_animated": "Materials/Special/M_PSXS_Special_RuinedCity_Animated.mat"
+   }
+  },
+  "PSXS_Special_Forest": {
+   "category": "Special",
+   "name": "Forest Night",
+   "note": "Pine forest silhouette, mist, moon and stars",
+   "colors": 13,
+   "max_colors": 24,
+   "free": false,
+   "tags": [
+    "forest",
+    "night",
+    "silhouette"
+   ],
+   "animated": true,
+   "anim": {
+    "twinkle": {
+     "amount": 0.8,
+     "threshold": 0.4,
+     "speed": 2.5,
+     "exclude": [
+      20,
+      26,
+      5
+     ]
+    }
+   },
+   "light": {
+    "sun": {
+     "az": 20.0,
+     "el": 26.0,
+     "color": "#90b0b8",
+     "energy": 0.5
+    },
+    "ambient": {
+     "color": "#1e3438",
+     "energy": 0.8
+    },
+    "fog": {
+     "color": "#040c0f",
+     "density": 0.025
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       0,
+       8,
+       16
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       8,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       8,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       8,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       0,
+       8,
+       16
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       0,
+       8,
+       16
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       8,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       8,
+       16,
+       24
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       0,
+       8,
+       16
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       0,
+       8,
+       8
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Special/PSXS_Special_Forest_512.png",
+     "256": "Textures/Cubemaps/256/Special/PSXS_Special_Forest_256.png"
+    },
+    "material": "Materials/Special/M_PSXS_Special_Forest.mat",
+    "material_animated": "Materials/Special/M_PSXS_Special_Forest_Animated.mat"
+   }
+  },
+  "PSXS_Special_Mountains": {
+   "category": "Special",
+   "name": "Mountains",
+   "note": "Layered mountain ranges with snow caps, clear day",
+   "colors": 25,
+   "max_colors": 32,
+   "free": false,
+   "tags": [
+    "mountains",
+    "day",
+    "silhouette"
+   ],
+   "animated": true,
+   "anim": {
+    "clouds": {
+     "color": "#ffffff",
+     "opacity": 0.4,
+     "coverage": 0.3,
+     "speed": 1.5,
+     "scale": 1.2
+    }
+   },
+   "light": {
+    "sun": {
+     "az": -140.0,
+     "el": 40.0,
+     "color": "#fff0d0",
+     "energy": 1.1
+    },
+    "ambient": {
+     "color": "#8aa0c0",
+     "energy": 0.7
+    },
+    "fog": {
+     "color": "#4f5c60",
+     "density": 0.01
+    }
+   },
+   "probes": {
+    "512": [
+     {
+      "face": "px",
+      "dir": [
+       0.998671,
+       0.025357,
+       -0.044862
+      ],
+      "rgb": [
+       90,
+       99,
+       107
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.998671,
+       0.025357,
+       0.044862
+      ],
+      "rgb": [
+       82,
+       90,
+       99
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.044862,
+       0.998671,
+       -0.025357
+      ],
+      "rgb": [
+       90,
+       132,
+       181
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.044862,
+       -0.998671,
+       0.025357
+      ],
+      "rgb": [
+       41,
+       57,
+       49
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.044862,
+       0.025357,
+       0.998671
+      ],
+      "rgb": [
+       82,
+       90,
+       99
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.044862,
+       0.025357,
+       -0.998671
+      ],
+      "rgb": [
+       57,
+       66,
+       57
+      ]
+     }
+    ],
+    "256": [
+     {
+      "face": "px",
+      "dir": [
+       0.994717,
+       0.050513,
+       -0.089369
+      ],
+      "rgb": [
+       90,
+       99,
+       107
+      ]
+     },
+     {
+      "face": "nx",
+      "dir": [
+       -0.994717,
+       0.050513,
+       0.089369
+      ],
+      "rgb": [
+       82,
+       90,
+       99
+      ]
+     },
+     {
+      "face": "py",
+      "dir": [
+       0.089369,
+       0.994717,
+       -0.050513
+      ],
+      "rgb": [
+       90,
+       132,
+       181
+      ]
+     },
+     {
+      "face": "ny",
+      "dir": [
+       0.089369,
+       -0.994717,
+       0.050513
+      ],
+      "rgb": [
+       41,
+       57,
+       49
+      ]
+     },
+     {
+      "face": "pz",
+      "dir": [
+       0.089369,
+       0.050513,
+       0.994717
+      ],
+      "rgb": [
+       82,
+       90,
+       99
+      ]
+     },
+     {
+      "face": "nz",
+      "dir": [
+       -0.089369,
+       0.050513,
+       -0.994717
+      ],
+      "rgb": [
+       90,
+       99,
+       107
+      ]
+     }
+    ]
+   },
+   "files": {
+    "cubemap": {
+     "512": "Textures/Cubemaps/512/Special/PSXS_Special_Mountains_512.png",
+     "256": "Textures/Cubemaps/256/Special/PSXS_Special_Mountains_256.png"
+    },
+    "material": "Materials/Special/M_PSXS_Special_Mountains.mat",
+    "material_animated": "Materials/Special/M_PSXS_Special_Mountains_Animated.mat"
+   }
+  }
+ }
+}
